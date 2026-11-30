@@ -2,13 +2,17 @@
 
 User's current priority: back up this independent studio to `kawilson129-cpu/Video_Production-Studio` and make it reusable on Mac/Windows. Commit/push to this studio repository is explicitly authorized. External Kiona-629 remains read-only. Do not move this studio into it. Read `docs/publish-result.json` for publication status, then `docs/NEW-COMPUTER.md` for restoration.
 
+## Continue here
+
+The user rejected the original DeRexi cut on creative quality. Preserve it as V1 and start a separate V2 session using the [design-first handoff](DESIGN-FIRST.md). The next deliverable is three playable 8–10 second concepts for creative selection. New installs, V2 previews and full production are pending.
+
 ## Completed
 
 - Shared Remotion 4.0.548, HyperFrames 0.10.2 and OpenFilm 0.5.0 npm runtimes, pinned lockfile; isolated adapters/templates and deterministic reusable motion components.
 - All seven initial repositories inspected with source revisions/licenses recorded. OpenMotion skills/template/reference library is available; its full app/MCP server is not built or running. Awesome Opus supplies inspiration/prompts; not every reference is executable code.
 - 57 studio-routed skills checked into `skills/`, including ElevenLabs, Fish, Earshot and Openverse guidance. Root AGENTS.md provides permanent workflow and selective discovery. `npm run skills -- KEYWORDS` searches the registry.
 - DeRexi brand kit, fonts/OFL notices, editable React composition and independently authored native fallback, storyboard/Motion.md, verified features, authentic approved screenshot copies and asset provenance.
-- Finished master: `sessions/derexi-graduation-2026/renders/DeRexi-A-New-Standard-1080p60.mp4`; 30s and 15s cuts and a 1080p30 fallback are in the same folder. Original locally synthesized music, no stock/paid-generation dependency. Graduation is December 3, 2026.
+- V1 backup master: `sessions/derexi-graduation-2026/renders/DeRexi-A-New-Standard-1080p60.mp4`; 30s and 15s cuts and a 1080p30 fallback are in the same folder. Original locally synthesized music, no stock/paid-generation dependency. Graduation is December 3, 2026.
 - Offline scrubber at `sessions/derexi-graduation-2026/previews/index.html`; actual MP4 player at `previews/watch.html`, plus a lightweight 540p preview. Remotion bundle builds; this sandbox blocks ordinary browser/server subprocesses, so delivered films used the SVG/Sharp/FFmpeg adapter. No unsupported framework conversion is claimed.
 - Encoded MP4 QA passed: full master 60s, 1920×1080, 60fps, all 3600 frames decoded, H.264/yuv420p, AAC 48kHz stereo, no detected black frames or excessive frame jumps; measured -16.01 LUFS, -2.61 dBTP. Cuts and 30fps fallback also passed their QA reports. Full-size frames and transitions were visually inspected/refined. Source copies and read-only evidence match original hashes.
 - Openverse anonymous API search and selected CC0 whoosh download tested, attributed and hash-recorded in `sessions/studio-audio-verification-20261130/`; original publisher license verified. This did not change the DeRexi soundtrack.
