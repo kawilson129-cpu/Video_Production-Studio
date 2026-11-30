@@ -1,8 +1,16 @@
 {
   "repository": "kawilson129-cpu/Video_Production-Studio",
-  "status": "prepared; remote publication not yet verified",
+  "status": "published and verified",
   "localGitDir": ".cache/studio-git",
   "normalGitPointer": "root .git blocked by agent sandbox; run node scripts/repository.mjs connect in normal Terminal",
   "includes": "studio sources, 57 skills, approved assets, final films, previews, QA, Mac/Windows setup and pinned restoration manifests",
-  "excludes": "credentials, node_modules, Python environments, vendor snapshots, model weights, caches"
+  "excludes": "credentials, node_modules, Python environments, vendor snapshots, model weights, caches",
+  "branch": "main",
+  "snapshotCommit": "0784d9a365f4c3b626c2fefc83afadd81f055170",
+  "snapshotTree": "394514ef9b552a758f00a3bf3a6ff0234a83f43b",
+  "verifiedFiles": 914,
+  "remoteMatchesLocal": true,
+  "verification": "docs/backup-verification.json",
+  "transport": "Authorized GitHub connector after terminal git push DNS failure; approved git fetch succeeded",
+  "localTracking": "main tracks origin/main; root .git pointer requires normal-terminal connect command"
 }

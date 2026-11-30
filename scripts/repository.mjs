@@ -11,7 +11,18 @@ if(command==='connect'){
  const existing=spawnSync('git',['remote','get-url','origin'],{cwd:root,encoding:'utf8'});
  if(existing.status===0&&existing.stdout.trim()!==remote)throw Error('Existing origin differs; inspect it before changing.');
  if(existing.status!==0)spawnSync('git',['remote','add','origin',remote],{cwd:root,stdio:'inherit'});
+ const fetch=spawnSync('git',['fetch','origin'],{cwd:root,stdio:'inherit'});
+ if(fetch.status===0){
+  const equal=spawnSync('git',['diff','--quiet','HEAD','origin/main'],{cwd:root});
+  if(equal.status===0){
+   // Only align identical committed trees; preserve working files and staged edits.
+   const align=spawnSync('git',['reset','--soft','origin/main'],{cwd:root,stdio:'inherit'});
+   if(align.status!==0)throw Error('Could not align identical local/remote history.');
+  }
+  spawnSync('git',['branch','--set-upstream-to=origin/main','main'],{cwd:root,stdio:'inherit'});
+ }
  console.log('Connected studio to '+remote);process.exit(0);
 }
 const prefix=fs.existsSync(path.join(root,'.git'))?[]:['--git-dir=.cache/studio-git','--work-tree=.'];
-const r=spawnSync('git',[...prefix,...process.argv.slice(2).length?process.argv.slice(2):['status','--short']],{cwd:root,stdio:'inherit'});if(r.error)throw r.error;process.exitCode=r.status??1;
+const argv=process.argv.slice(2);
+const r=spawnSync('git',[...prefix,...(argv.length?argv:['status','--short'])],{cwd:root,stdio:'inherit'});if(r.error)throw r.error;process.exitCode=r.status??1;

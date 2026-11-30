@@ -16,7 +16,7 @@ if(fs.existsSync(npm))run(process.execPath,[npm,'ci','--ignore-scripts','--legac
 else run(process.platform==='win32'?'npm.cmd':'npm',['ci','--ignore-scripts','--legacy-peer-deps'],{shell:process.platform==='win32'});
 let py;
 if(args.includes('--libraries')||args.includes('--earshot')){
- const candidates=process.platform==='win32'?[['py',['-3.12']],['python',[]]]:[['python3.12',[]],['python3',[]]];
+ const candidates=process.platform==='win32'?[['py',['-3.12']],['python',[]]]:[[path.join(root,'engines/runtime/python312/python/bin/python3.12'),[]],['python3.12',[]],['python3',[]]];
  py=candidates.find(([exe,prefix])=>spawnSync(exe,[...prefix,'-c','import sys;sys.exit(0 if sys.version_info[:2]==(3,12) else 1)'],{stdio:'ignore'}).status===0);
  if(!py)throw Error('Install Python 3.12 and rerun with --libraries and/or --earshot. Core npm setup completed.');
  if(args.includes('--libraries'))run(py[0],[...py[1],'scripts/restore-sources.py']);
