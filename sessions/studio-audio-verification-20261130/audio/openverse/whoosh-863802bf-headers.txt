@@ -1,0 +1,20 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 21:12:00 GMT
+content-type: application/json
+server: cloudflare
+vary: Accept-Encoding
+vary: Accept, Authorization, origin
+allow: GET, HEAD, OPTIONS
+x-ratelimit-limit-anon_burst: 100/min
+x-ratelimit-available-anon_burst: 99
+x-ratelimit-limit-anon_sustained: 1000/day
+x-ratelimit-available-anon_sustained: 999
+x-frame-options: DENY
+x-content-type-options: nosniff
+referrer-policy: same-origin
+cross-origin-opener-policy: same-origin
+x-request-id: 94733d6b-c999-497e-aeff-2abd8b840bc4
+last-modified: Mon, 30 Nov 2026 21:12:00 GMT
+cf-cache-status: MISS
+cf-ray: a62cd90aab39b179-CMH
+

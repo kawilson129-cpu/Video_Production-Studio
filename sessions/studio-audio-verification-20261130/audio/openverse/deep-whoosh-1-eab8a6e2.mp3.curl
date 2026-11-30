@@ -1,0 +1,5 @@
+location
+fail
+url = "https://cdn.freesound.org/previews/351/351256_2247456-hq.mp3"
+output = "/Users/adult/Desktop/Video_Production/sessions/studio-audio-verification-20261130/audio/openverse/deep-whoosh-1-eab8a6e2.mp3"
+dump-header = "/Users/adult/Desktop/Video_Production/sessions/studio-audio-verification-20261130/audio/openverse/deep-whoosh-1-eab8a6e2.mp3-headers.txt"

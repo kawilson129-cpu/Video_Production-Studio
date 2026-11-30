@@ -1,0 +1,25 @@
+[ {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@b8c2be851f62f6a394ec57955d7f31335d7cb6d4/inspector.html?ws=127.0.0.1:9230/devtools/page/889D3C1AEE8347E9AC0C03E6C2520D38",
+   "id": "889D3C1AEE8347E9AC0C03E6C2520D38",
+   "title": "DeRexi — Preview ready",
+   "type": "page",
+   "url": "file:///Users/adult/Desktop/Video_Production/sessions/derexi-graduation-2026/previews/index.html",
+   "webSocketDebuggerUrl": "ws://127.0.0.1:9230/devtools/page/889D3C1AEE8347E9AC0C03E6C2520D38"
+}, {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@b8c2be851f62f6a394ec57955d7f31335d7cb6d4/inspector.html?ws=127.0.0.1:9230/devtools/page/7983F4C599E5770B758F08082E774C9E",
+   "id": "7983F4C599E5770B758F08082E774C9E",
+   "title": "about:blank",
+   "type": "page",
+   "url": "about:blank",
+   "webSocketDebuggerUrl": "ws://127.0.0.1:9230/devtools/page/7983F4C599E5770B758F08082E774C9E"
+}, {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@b8c2be851f62f6a394ec57955d7f31335d7cb6d4/inspector.html?ws=127.0.0.1:9230/devtools/page/2B74D5BC640F0D70A753EFBCC6C227D5",
+   "id": "2B74D5BC640F0D70A753EFBCC6C227D5",
+   "title": "Omnibox Popup",
+   "type": "browser_ui",
+   "url": "chrome://omnibox-popup.top-chrome/",
+   "webSocketDebuggerUrl": "ws://127.0.0.1:9230/devtools/page/2B74D5BC640F0D70A753EFBCC6C227D5"
+} ]

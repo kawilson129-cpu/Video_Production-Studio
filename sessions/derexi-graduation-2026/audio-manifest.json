@@ -1,0 +1,23 @@
+{
+  "license": "CC0-1.0",
+  "creator": "Original synthesized score created for this studio",
+  "samples": "none",
+  "bpm": 120,
+  "sample_rate": 48000,
+  "channels": 2,
+  "visual_anchor_seconds": [
+    7,
+    14,
+    20.5,
+    27,
+    30,
+    34.5,
+    39,
+    42.5,
+    46,
+    49.5,
+    56
+  ],
+  "synthesis": "scripts/create-score.py",
+  "note": "Music and cues share the composition timeline. No third-party recording; audio is measured during QA."
+}

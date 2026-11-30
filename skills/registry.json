@@ -1,0 +1,344 @@
+[
+  {
+    "name": "agents",
+    "path": "skills/agents/SKILL.md",
+    "description": "Build voice AI agents with ElevenLabs. Use when creating voice assistants, customer service bots, interactive voice characters, or any real-time voice conversation experience, and when configuring an agent's tools, workflows, or procedures, including creating, editing, and publishing free-form and structured procedure drafts on an agent branch over the SDKs or REST API.",
+    "sha256": "2fa00a2afeca4886b1290743b4bdcc453d32da8cb8709c11e095b7c7d52219c3"
+  },
+  {
+    "name": "agents-platform",
+    "path": "skills/agents-platform/SKILL.md",
+    "description": "Manage ElevenLabs voice agents through the connected ElevenLabs MCP server. Use when the user asks to create, configure, test, deploy, or inspect agents, knowledge bases, agent tools, tests, or conversations directly on their ElevenLabs account \u2014 rather than writing application code. Requires the ElevenLabs MCP server bundled with this plugin.",
+    "sha256": "8dac2ad87d3e5332341258b49b8a8f5bb76e0b73d160cb0ffb2d37e54700313a"
+  },
+  {
+    "name": "bang-motion",
+    "path": "skills/bang-motion/SKILL.md",
+    "description": "Membangun motion graphic sinematik di browser (promo video, opener, intro, bumper, kinetic typography, explainer/video penjelasan bergambar 16:9 atau 9:16) memakai HTML + CSS + GSAP (+ Three.js bila perlu), dengan hasil yang bergerak seperti video sungguhan \u2014 bukan slide presentasi. Gunakan skill ini setiap kali user meminta \"video promo\", \"opener\", \"intro animasi\", \"motion graphic\", \"bumper\", \"kinetic typography\", \"animasi teks sinematik\", \"explainer\", \"video penjelasan\" (jurnalisme visual, kar",
+    "sha256": "c4782d6002ed2fda3d4dd0acf82a925f7aaf78a11bbb9c6e981763c587cd36de"
+  },
+  {
+    "name": "canvas",
+    "path": "skills/canvas/SKILL.md",
+    "description": "The project's canvas in OpenFilm, the board beside the edit. Read it when the person asks for the canvas or points at a canvas node, asks for a storyboard, shots, a character, or to lay out ideas, references and shots before they go into the film.",
+    "sha256": "93e10077c4f3095068b9c63592ce9aee0b459f28bfa354aab9c6e4f7f43116ee"
+  },
+  {
+    "name": "creative-studio",
+    "path": "skills/creative-studio/SKILL.md",
+    "description": "Generate and edit media through the connected ElevenLabs MCP server \u2014 speech, images, video, music, and transcription. Use when the user asks to generate a voiceover, image, video, or soundtrack, edit an image, or transcribe audio directly, rather than writing application code. Requires the ElevenLabs MCP server bundled with this plugin.",
+    "sha256": "45644777807ba7ca614a44d357e3d53da7bc00465260b00b0513b82877a20c3a"
+  },
+  {
+    "name": "dubbing",
+    "path": "skills/dubbing/SKILL.md",
+    "description": "Dub audio and video into other languages using the ElevenLabs Dubbing API (dubbing_v2), preserving the original speakers' voices. Use when translating videos, podcasts, or recordings into other languages, localizing media content, reviewing or correcting dubbing transcripts and translations, or regenerating a dub after edits.",
+    "sha256": "7903128517798ea87b6405d6485a0fbf87aea7134f630592bbaa8ef037828802"
+  },
+  {
+    "name": "earshot",
+    "path": "skills/earshot/SKILL.md",
+    "description": "Make sounds with earshot whenever a product, game, page, animation or film needs a sound and no recording is at hand - interface sounds (taps, toggles, hovers, typing, success, error, notifications), everyday foley for games, 3D and video (footsteps, doors, drawers, switches, keys, cloth, glass, water, metal, swings, punches, explosions, animals, kitchen and street sounds), ambience beds (fire, sea, rain, wind, crickets, a cafe, a street), game sounds (coins, fanfares, 8-bit), drums, motion-desi",
+    "sha256": "41425a9986200073533d31d16bfdf1c5221151c0440db4fc2d049158ea09117b"
+  },
+  {
+    "name": "figma",
+    "path": "skills/figma/SKILL.md",
+    "description": "Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not slides), shaders and connector-assisted motion. Use when the person asks to use a Figma design, frame, logo or brand in a video; a bare figma.com link is not that ask.",
+    "sha256": "af8c3893a1dc775baee7d86815ae4f7dbded62675d81f2aee4b09406dbb236ab"
+  },
+  {
+    "name": "film",
+    "path": "skills/film/SKILL.md",
+    "description": "How an OpenFilm film is made, and how to see it. Read it whole before you make or change a film, its film.html or its pages, and before you look at one.",
+    "sha256": "a3d40fae2d3b015f62d29843727564782cbc23c47c5c5343512ea45645334259"
+  },
+  {
+    "name": "fish-audio-api",
+    "path": "skills/fish-audio-api/SKILL.md",
+    "description": "Write direct HTTP / WebSocket calls to the Fish Audio platform (TTS, ASR, voice design, voice models, wallet, real-time TTS streaming) without depending on the Python or JavaScript SDK. Use when the user asks to call Fish Audio from curl, a language without an official SDK, an edge/runtime environment that cannot install the SDK, or when they explicitly want raw REST / WebSocket code. Covers authentication, endpoint URLs, required headers, request / response schemas, MessagePack vs JSON vs multi",
+    "sha256": "7a04a0020febddbf1ea61a90a567643d1bafdced58fb2c66e3664f1e143a514e"
+  },
+  {
+    "name": "hyperframes",
+    "path": "skills/hyperframes/SKILL.md",
+    "description": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds the render contract, the work loop and what each kind of video needs.",
+    "sha256": "6c67ce2bea9d0078b80aeebbf9fdf10f261b541d4e18d04eef9622db81aa9c8e"
+  },
+  {
+    "name": "hyperframes-cli",
+    "path": "skills/hyperframes-cli/SKILL.md",
+    "description": "HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures.",
+    "sha256": "29cfc26cfabcf0ae1778012e3eb1fd0deccf79e71525e5ecefdfe2b554c3486e"
+  },
+  {
+    "name": "hyperframes-registry",
+    "path": "skills/hyperframes-registry/SKILL.md",
+    "description": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT scanlines, glitch, film grain, a chart); also for hyperframes add and catalog.",
+    "sha256": "dc17b1d44ad2cf992e5ab7e3edb83ce0d7ad847ebc660ec513b0c40e660abf09"
+  },
+  {
+    "name": "media",
+    "path": "skills/media/SKILL.md",
+    "description": "Media for an OpenFilm film. Read it before you add music, a sound effect or a sticker, and before you make voice-over, pictures, video or transcripts, or search the web.",
+    "sha256": "c6e195d8a235d7ab909dd067b495eb40dc2bd2ed52219a35da12a8da2c2c8ed9"
+  },
+  {
+    "name": "media-use",
+    "path": "skills/media-use/SKILL.md",
+    "description": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also for footage that looks dark, flat or dull, or should be stylized or hidden.",
+    "sha256": "2e397e03f84170cb12344d5b4a7b3c837c88a8ba56333f665cbaf3729a3b2d45"
+  },
+  {
+    "name": "music",
+    "path": "skills/music/SKILL.md",
+    "description": "Generate music using ElevenLabs Music API. Use when creating instrumental tracks, songs with lyrics, background music, jingles, or any AI-generated music composition. Supports prompt-based generation, composition plans for granular control, and detailed output with metadata.",
+    "sha256": "7d868f6f5a09131c11bbeccf9142cbb3cbdc27b5c47cd788c57cb5f35392763d"
+  },
+  {
+    "name": "onboarding",
+    "path": "skills/onboarding/SKILL.md",
+    "description": "Add ElevenLabs to a project from scratch. Use when the user wants to start using ElevenLabs, add text to speech, speech to text, voice agents, real-time voice for their own agent runtime (Speech Engine), sound effects, music, voice changing, voice isolation, or dubbing to their app, or get set up with an ElevenLabs account or API key for the first time. Handles sign-in and API key creation, then builds what the user asked for and offers a test request; the user leaves the conversation once, to a",
+    "sha256": "6b2cd83b57745074ff771e3e652c82951849f9ce1c114fd2391be3e5d948204c"
+  },
+  {
+    "name": "openfilm",
+    "path": "skills/openfilm/SKILL.md",
+    "description": "Make videos as web pages with OpenFilm. Use when the user asks for a video, motion graphics, an animation, a launch film, an explainer, a music video, to edit, cut, check or render a film (film.html and pages with window.film), or to open OpenFilm or its Studio.",
+    "sha256": "ca5651973cb46aa575897bafcd818337ae4e522d5025212ff41e62c62bec9c76"
+  },
+  {
+    "name": "openmotion",
+    "path": "skills/openmotion/SKILL.md",
+    "description": "Create and edit videos with OpenMotion, recreate a reference video, or adapt an editable template. Connect to the OpenMotion Cloud Streamable HTTP MCP service and complete OAuth 2.1 login and onboarding when missing, then continue through the matching production workflow. Use for OpenMotion setup and first use; an already-selected specialist continues directly. Repository development does not trigger video production.",
+    "sha256": "100f5418b8392a622b30aa3dc08ab53e24ded862bd33c8fe96385181f2ab1f60"
+  },
+  {
+    "name": "openmotion-design",
+    "path": "skills/openmotion-design/SKILL.md",
+    "description": ">-   Create, revise, version, annotate, import and export HTML Design Studio projects   (interactive web/app prototypes, 16:9 slide decks with speaker notes, print-ready documents,   website clones, data-backed live artifacts and WebGL2 experiences) through openmotion_design_catalog,   openmotion_design_project, openmotion_design_edit and openmotion_design_comments.   OpenMotion runs no internal design agent: external Agents author and iterate over MCP while Design Studio previews, annotates and",
+    "sha256": "294bd5787fced934df83de95ddcf083794359af038e50751aa2739beb54488d0"
+  },
+  {
+    "name": "openmotion-director",
+    "path": "skills/openmotion-director/SKILL.md",
+    "description": "Plan and create original motion videos and motion graphics with OpenMotion, including esports recaps, explainers, product demos, and brand films, or first planning how a video should be presented. Also use for narrative, motion, or sound redesign and creative review. Execute established edits/exports with openmotion-production, editable templates with openmotion-template-to-video, reference reconstruction with openmotion-recreate, and reusable templates with openmotion-video-to-template. Reposit",
+    "sha256": "61bedb5d8ffb3b98920158084b1b459357f63425faf386b4eaa9b7cc17169f04"
+  },
+  {
+    "name": "openmotion-game",
+    "path": "skills/openmotion-game/SKILL.md",
+    "description": "Build, remix, validate and locally publish playable browser games through the OpenMotion game tools, including deterministic server-authoritative multiplayer rooms and a consistent art direction.",
+    "sha256": "6013ee77e484877a672fdeca3da87cd9ad363207e81b400744994d4490d1f3cc"
+  },
+  {
+    "name": "openmotion-media",
+    "path": "skills/openmotion-media/SKILL.md",
+    "description": ">-   Generate, poll and inspect individual image, video, speech or music assets through   openmotion_assets_use after openmotion_media_use discovery (configured Atlas Cloud, fal.ai, WaveSpeedAI or OpenDesign Cloud BYOK   providers, or a signed-in OpenDesign account), either when delegated by an OpenMotion film workflow or for a standalone   asset-generation request. Native-only tasks with no new speech or music stay outside generation unless explicitly requested. Not a whole-film entry point: cr",
+    "sha256": "900e2e3309f08e1e30cf27006c4ec953afdb55c896414cb5c95b8d024370295a"
+  },
+  {
+    "name": "openmotion-production",
+    "path": "skills/openmotion-production/SKILL.md",
+    "description": "Execute local edits, asset or audio replacements, previews, technical troubleshooting, exports, and delivery on an existing OpenMotion project under established creative decisions. Use openmotion-director for narrative, motion, or audiovisual redesign; openmotion-template-to-video for existing templates; openmotion-recreate for recreating a reference video; and openmotion-video-to-template for reusable templates. Repository development and documentation maintenance do not trigger video productio",
+    "sha256": "9f2e7afc3e4bb5481d627689fd5c1a30f36b802b791e4ee521028d95e119b9d3"
+  },
+  {
+    "name": "openmotion-recreate",
+    "path": "skills/openmotion-recreate/SKILL.md",
+    "description": ">-   Recreate a reference video (a link or file) as the user's own film with OpenMotion: rebuild it as an   editable OpenMotion project and hand it over open in the editor, keeping the original content or   swapping in the user's copy, brand and assets. This includes small edits to   the user's own finished video when no editable project for it exists. \"Make one like this\" and \"I   want this feel\" both count as recreation. In a workspace with the user's product material, a bare   link alone mean",
+    "sha256": "7b63deb4550c04fba85b594309dffc14eb3455896fd8294de023967a70c66a8e"
+  },
+  {
+    "name": "openmotion-template-to-video",
+    "path": "skills/openmotion-template-to-video/SKILL.md",
+    "description": "Browse, compare and recommend OpenMotion catalog templates with a visible library preview, or make a video from an existing editable template, project folder, ZIP or selected gallery source. Preserve agreed motion and content; resume existing work. Video-only references use openmotion-recreate; reusable template production uses openmotion-video-to-template.",
+    "sha256": "74199bc6052a973d9c5b604ce52e2bcfbd52d0d68f5236699448457cb0b4a76c"
+  },
+  {
+    "name": "openmotion-video-to-template",
+    "path": "skills/openmotion-video-to-template/SKILL.md",
+    "description": "Rebuild a reference video (pure motion graphics or mixed media with products, people, or audio) into a reusable editable OpenMotion template with source files, assets, preview, editing guide, and folder or ZIP delivery. Use only when a reusable template is requested; use openmotion-recreate for a single film recreation, openmotion-template-to-video for adapting an existing template, and openmotion-director for original videos.",
+    "sha256": "370aec54cbc925953b610aed977692af360ae771edc935b9c5d7b7695b490dae"
+  },
+  {
+    "name": "openverse-media",
+    "path": "skills/openverse-media/SKILL.md",
+    "description": "Search Openverse for openly licensed audio, music, ambience and SFX; import selected files with publisher/license provenance and attribution into a studio session.",
+    "sha256": "674e2e67a313b0c93265701a7c2250e95c844e5b0aa8ea4b9e4c98ab99b9c803"
+  },
+  {
+    "name": "product-launch-motion",
+    "path": "skills/product-launch-motion/SKILL.md",
+    "description": "Use when asked to make a launch video, product film, motion design piece, UI motion reel, Dribbble-style UI animation or animated brand/logo sting \u2014 anything rendered to MP4 from HTML with a cursor, morphing UI, springs, beat-synced music and SFX. Carries Chan's full creative direction (one shape never cut, blur content swaps, springs, real data, logo slams, no creative limits) and the proven build/render pipeline (pure seek(t), closed-form springs, Playwright subframes, ffmpeg tmix, numpy beat ",
+    "sha256": "acf8bfd76b6161e14420421552589ad6ba97cd36f004b9d955fe05c37991392f"
+  },
+  {
+    "name": "real-sound",
+    "path": "skills/real-sound/SKILL.md",
+    "description": "Build premium, realistic soundtracks for code-made videos and animations from real licensed recordings - launch films, product and feature videos, UI walkthroughs, logo stings, explainers, trailers and animated shorts made with Remotion, HyperFrames, three.js, GSAP or any renderer. Use this whenever a video or animation needs sound design, SFX, foley, ambience, music, a soundtrack, a score, UI click / whoosh / riser / impact / logo-sting sounds, or a music edit to picture; whenever a synthesized",
+    "sha256": "4810cd9a42676d927ca3cee29933bdbf2ddb92976e869fa439f38531bbc59a0e"
+  },
+  {
+    "name": "realtime",
+    "path": "skills/realtime/SKILL.md",
+    "description": "Use ElevenLabs Realtime models (`eleven_realtime_v1_mini`, `eleven_realtime_v1_max`), the low-latency models built for voice conversation. Use when the user wants to create an ElevenAgents agent on a Realtime model or switch an existing agent's Voice mode to Realtime, set `conversation_config.realtime_model`, choose between Realtime Mini and Max, or debug a Realtime agent that won't publish or transfer. Also use when migrating a voice app built on OpenAI's Realtime API and SDK (`@openai/agents-r",
+    "sha256": "7fc54e609b367be2972874090e1a09b8341a139a7d808e79fd3ce7d836042be7"
+  },
+  {
+    "name": "remotion-best-practices",
+    "path": "skills/remotion-best-practices/SKILL.md",
+    "description": "Router for all Remotion skills",
+    "sha256": "f10438b38508848859407dd940d0a45130db3a5190cd845e1d6d5ecf4d2babb7"
+  },
+  {
+    "name": "remotion-captions",
+    "path": "skills/remotion-captions/SKILL.md",
+    "description": "Transcribing, displaying and animating captions",
+    "sha256": "b4acfb09371183fdf243d9574eb21af786e4117ac2c8f62aebc501fef6a9d7e7"
+  },
+  {
+    "name": "remotion-create",
+    "path": "skills/remotion-create/SKILL.md",
+    "description": "Create a new Remotion video",
+    "sha256": "bf73e67cbcf50518f97f05ee2487492bcc69dc41694655217d10de2a9524d4db"
+  },
+  {
+    "name": "remotion-docs",
+    "path": "skills/remotion-docs/SKILL.md",
+    "description": "Search Remotion documentation",
+    "sha256": "02a1796cb8b61deb77e9988b5934de6324808cb79e6a855f41b1ff11133b0b34"
+  },
+  {
+    "name": "remotion-elements",
+    "path": "skills/remotion-elements/SKILL.md",
+    "description": "Installs Elements, reusable video components such as titles, backgrounds, charts and caption styles, into a Remotion project with `npx remotion elements use`. Registers Element libraries in Remotion Studio with `npx remotion elements add-library`. Use when given an Element page URL or an Element library URL, or when a video needs a ready-made component.",
+    "sha256": "36dd5ef7aa16ae59e925fcdf0c84d09e0960d6dfbd6bc4d5ec4ee9002b837012"
+  },
+  {
+    "name": "remotion-interactivity",
+    "path": "skills/remotion-interactivity/SKILL.md",
+    "description": "Structures Remotion markup so layers, timing and styles are editable in Remotion Studio. Use when writing a new composition or restructuring existing markup.",
+    "sha256": "0e41fba0a056f16e6a3812c0909f022e275719548fc054c607ed658f5a8181c0"
+  },
+  {
+    "name": "remotion-license",
+    "path": "skills/remotion-license/SKILL.md",
+    "description": "Find Remotion license information, FAQs, terms, and where to buy a license.",
+    "sha256": "20e8aa91d60b0726c89ebcae45c7a1304f96a0bf93292515259df72512c21471"
+  },
+  {
+    "name": "remotion-maps",
+    "path": "skills/remotion-maps/SKILL.md",
+    "description": "Remotion Map animation knowledge",
+    "sha256": "158b9b7f7857fb1f7b76cb0d9a9c9d8afc827237800a25c6c8da5098ddce0f16"
+  },
+  {
+    "name": "remotion-markup",
+    "path": "skills/remotion-markup/SKILL.md",
+    "description": "Content, animation and effects best practices",
+    "sha256": "78d18e6f6dd9f21be20f2c7e4f3a48ab5cae8a415209ec9a623926a87cedfd7e"
+  },
+  {
+    "name": "remotion-multimedia",
+    "path": "skills/remotion-multimedia/SKILL.md",
+    "description": "Interacting with Mediabunny",
+    "sha256": "686cd520da49095f04904fb951014c0c8c175f7c09ae9fd781f68e7331baf9ab"
+  },
+  {
+    "name": "remotion-render",
+    "path": "skills/remotion-render/SKILL.md",
+    "description": "Export a Remotion video, still image, or editable OpenTimelineIO timeline",
+    "sha256": "fa3b2d8aab570c82e3762fb6d50593092abdcd7879ff283f466d085a1d49045d"
+  },
+  {
+    "name": "remotion-saas",
+    "path": "skills/remotion-saas/SKILL.md",
+    "description": "Build an app with Remotion",
+    "sha256": "cb3f7a676ec88504fb93de659327d8df0b38ff7793bb150b87c8c6ec45b7b270"
+  },
+  {
+    "name": "remotion-studio",
+    "path": "skills/remotion-studio/SKILL.md",
+    "description": "Preview a Remotion video",
+    "sha256": "b18cc1f14b8f5abd89420cf9eee888f8d64c397cb7a85f6387caa1979d38a3f5"
+  },
+  {
+    "name": "remotion-to-hyperframes",
+    "path": "skills/remotion-to-hyperframes/SKILL.md",
+    "description": "Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first, also Motion Canvas, Lottie, Three.js, p5.js, canvas or plain HTML/CSS animation, or renders from Manim, After Effects or Blender. Use to port, convert, migrate or reuse work made with another tool.",
+    "sha256": "f023772845aefbf83ba688082fca5eb41531ee3e363f97ba873d7570a7bc34cd"
+  },
+  {
+    "name": "remotion-upgrade",
+    "path": "skills/remotion-upgrade/SKILL.md",
+    "description": "Upgrade Remotion, and related packages",
+    "sha256": "d6950c0d6de50f0defc5cfb3876079828c5235a99626fbeafa35570562d16858"
+  },
+  {
+    "name": "reverse-any-video",
+    "path": "skills/reverse-any-video/SKILL.md",
+    "description": "Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked against the original frame by frame. Use to reverse, recreate, remake, replicate or copy a video, or \u300c\u590d\u523b\u8fd9\u4e2a\u89c6\u9891\u300d\u300c\u7167\u7740\u8fd9\u4e2a\u89c6\u9891\u505a\u4e00\u4e2a\u300d.",
+    "sha256": "9038cadd1a7b4090f990588498106ca9eb3ca9424df93eb3f9e414d2dae5c0d7"
+  },
+  {
+    "name": "setup-api-key",
+    "path": "skills/setup-api-key/SKILL.md",
+    "description": "Fix or hand-configure an existing ElevenLabs API key. Use when a key stopped working (401 or invalid_api_key), when an administrator issued the key, when the user's role cannot create keys, or when the user already has a key and needs it in the right place. Checks whether ELEVENLABS_API_KEY is configured and valid, without reading it into the conversation. Not for first-time setup or adding ElevenLabs to a project (use onboarding).",
+    "sha256": "a02630dd7d05acd2b8a8ca873dbc09b6127f333e2c1afe98c7f9dbbc416612c9"
+  },
+  {
+    "name": "slideshow",
+    "path": "skills/slideshow/SKILL.md",
+    "description": "Build a HyperFrames slideshow to present live - slides, fragment reveals, branching hotspots and presenter mode with speaker notes, served by `hyperframes present` - or turn an existing page into one. Use when the person wants a deck or presentation rather than a rendered video.",
+    "sha256": "d6f1cc17e75d86614ef55e9c06fa61df34080de92f77992c0a889edd54e89c27"
+  },
+  {
+    "name": "sound-effects",
+    "path": "skills/sound-effects/SKILL.md",
+    "description": "Generate sound effects from text descriptions using ElevenLabs. Use when creating sound effects, generating audio textures, producing ambient sounds, cinematic impacts, UI sounds, or any audio that isn't speech. Supports looping, duration control, and prompt influence tuning.",
+    "sha256": "c26a5828ad2176d5e9cb9f8e428d45654834510b6150c78bf2b12b2909292ccd"
+  },
+  {
+    "name": "speech-engine",
+    "path": "skills/speech-engine/SKILL.md",
+    "description": "Add real-time voice conversations to a custom agent runtime with ElevenLabs Speech Engine. Use when building Speech Engine servers, WebSocket handlers, WebRTC browser clients, conversation token endpoints, interruption-aware streaming responses, or voice-enabled chat agents that connect developer-owned server logic to ElevenLabs speech-to-text and text-to-speech.",
+    "sha256": "b113dc554268a6493dfd85f06e16f11f73036bceae614b6fe22ef00d39bfadff"
+  },
+  {
+    "name": "speech-to-text",
+    "path": "skills/speech-to-text/SKILL.md",
+    "description": "Transcribe audio to text using ElevenLabs Scribe v3. Use when converting audio/video to text, generating subtitles, transcribing meetings, or processing spoken content.",
+    "sha256": "e35f7188c0a2ecd34327b68cff46ef6c58f45712f728ac3b3fadb93aa750e476"
+  },
+  {
+    "name": "studio-reference-search",
+    "path": "skills/studio-reference-search/SKILL.md",
+    "description": "Search installed motion capabilities, OpenMotion templates and Awesome Opus video prompt patterns without loading the entire library.",
+    "sha256": "dc6a37a9a054d4697056d75d88782c8efaf70782a1a5d9c2ee30e02b287c8e9a"
+  },
+  {
+    "name": "style-sampling",
+    "path": "skills/style-sampling/SKILL.md",
+    "description": "Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person's topic. Use for \"an episode of\", \"in the style of\", \"sample this style\", \u300c\u7528\u8fd9\u4e2a\u98ce\u683c\u505a\u4e00\u96c6\u300d. One video to copy is reverse-any-video.",
+    "sha256": "e53526e3561c6ca0e1cd6e2c6b912585b40be4858a58c2025b1f27f734a178b1"
+  },
+  {
+    "name": "text-to-speech",
+    "path": "skills/text-to-speech/SKILL.md",
+    "description": "Convert text to speech using ElevenLabs voice AI. Use when generating audio from text, creating voiceovers, building voice apps, or synthesizing speech in 90+ languages.",
+    "sha256": "416fac1344b8d6c833cf339c5353fd421a34cf1d01bb3c0ff1a8bc7fc53cb03c"
+  },
+  {
+    "name": "voice-changer",
+    "path": "skills/voice-changer/SKILL.md",
+    "description": "Transform the voice in an audio recording into a different target voice while preserving emotion, timing, and delivery using the ElevenLabs Voice Changer (speech-to-speech) API. Use when converting one voice to another, changing the speaker/narrator of an existing recording, dubbing a voice-over in a different voice, creating character voices from a scratch performance, anonymizing a speaker, or any \"voice conversion / voice transfer / speech-to-speech\" task. Make sure to use this skill whenever",
+    "sha256": "8dafae08f904cbde5cc0a7ee637245d9b9c71be4a1246b86a4fbfeb83841a8d1"
+  },
+  {
+    "name": "voice-isolator",
+    "path": "skills/voice-isolator/SKILL.md",
+    "description": "Remove background noise and isolate vocals/speech from audio using ElevenLabs Voice Isolator (audio isolation) API. Use when cleaning up noisy recordings, removing music or background ambience from dialogue, isolating speech from field recordings, preparing audio for transcription, extracting vocals, or any \"denoise / clean up / isolate voice\" task.",
+    "sha256": "2f2d5a9f330e4cf6da4e1123e5076cacfc29259fe75eb891059bae67934d55e9"
+  }
+]

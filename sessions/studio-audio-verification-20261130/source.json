@@ -1,0 +1,9 @@
+{
+  "type": "standalone",
+  "location": null,
+  "brief": "Read-only Openverse search/download and local Earshot synthesis/listening verification; no soundtrack changes",
+  "assets": [],
+  "asset_manifests": [
+    "audio/openverse/assets.json"
+  ]
+}

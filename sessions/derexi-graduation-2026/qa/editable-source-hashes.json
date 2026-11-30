@@ -1,0 +1,30 @@
+[
+  {
+    "file": "brand-kits/derexi/tokens.json",
+    "sha256": "9cbd19506dbce815af211cefdac6c1f0cadccf2d1b9edfddf15343a44367dc36"
+  },
+  {
+    "file": "brand-kits/derexi/font-paths.json",
+    "sha256": "809d96a3811665e4b22835b5909d8b8c74d62f763938df4d67f39afbaaf2a766"
+  },
+  {
+    "file": "engines/native/motion.mjs",
+    "sha256": "77c9e1f2ea7cd50dc17998d7f5d3c371e84cbd2bd62374c38be42f2aa480763d"
+  },
+  {
+    "file": "engines/remotion/motion.tsx",
+    "sha256": "c9864028e191adb29665bf074d2fa98e5a3cd286377ba2c1843f6a14eb848b5b"
+  },
+  {
+    "file": "sessions/derexi-graduation-2026/composition/Film.tsx",
+    "sha256": "0e2e46c48ca2ff03601bd4b4345ea5c4fd19ad7c113b205db910bebd3c3f8cdd"
+  },
+  {
+    "file": "sessions/derexi-graduation-2026/composition/native.mjs",
+    "sha256": "66b170f1f4ac2b22267d88d19ff6a8a16f79afe7264d647e1c56402bb9ac98a7"
+  },
+  {
+    "file": "sessions/derexi-graduation-2026/composition/index.tsx",
+    "sha256": "c7c9cfea8013c40266ffd80bfda5bdfaff24d28081eb24f626f689a9be7ed240"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "title": "Studio workflow verification",
+  "brief": "Session isolation and preview verification.",
+  "type": "explainer",
+  "duration": 3,
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "brand": null,
+  "palette": {
+    "ink": "#141414",
+    "ivory": "#F3EEE4",
+    "gold": "#B8945E",
+    "muted": "#AAA39A",
+    "serif": "Georgia",
+    "sans": "Arial",
+    "mono": "monospace"
+  },
+  "beats": [
+    {
+      "title": "Studio workflow verification",
+      "detail": "Session isolation and preview verification."
+    },
+    {
+      "title": "Your next chapter",
+      "detail": "Replace this starter copy with source-verified content."
+    }
+  ]
+}

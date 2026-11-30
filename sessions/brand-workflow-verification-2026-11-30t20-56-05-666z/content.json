@@ -1,0 +1,29 @@
+{
+  "title": "Brand workflow verification",
+  "brief": "An original video.",
+  "type": "social",
+  "duration": 15,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "brand": "derexi",
+  "palette": {
+    "ink": "#100D0B",
+    "ivory": "#F3EEE4",
+    "gold": "#CDB08A",
+    "muted": "#AFA294",
+    "serif": "Fraunces",
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono"
+  },
+  "beats": [
+    {
+      "title": "Brand workflow verification",
+      "detail": "An original video."
+    },
+    {
+      "title": "Your next chapter",
+      "detail": "Replace this starter copy with source-verified content."
+    }
+  ]
+}

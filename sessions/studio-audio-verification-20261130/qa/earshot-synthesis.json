@@ -1,0 +1,40 @@
+{
+ "summary": "earshot-success.wav: success/shutter (0.36 s, peak at 0.10 s, -15 LUFS, clean) [success]\nalso: complete/shutter, success/click, complete/chop",
+ "sound": "success/shutter",
+ "files": [
+  "/Users/adult/Desktop/Video_Production/sessions/studio-audio-verification-20261130/audio/earshot-success.wav"
+ ],
+ "why": [
+  "success"
+ ],
+ "also": [
+  "complete/shutter",
+  "success/click",
+  "complete/chop"
+ ],
+ "not_in_sound": [],
+ "unknown": [],
+ "takes": [
+  {
+   "id": "success/shutter",
+   "kind": "click",
+   "seed": 0,
+   "dur_s": 0.362,
+   "peak_dbfs": -1.0,
+   "lufs_max": -14.6,
+   "checks": {
+    "ok": true,
+    "warnings": [],
+    "notes": [
+     {
+      "code": "tail",
+      "msg": "the tail rises again by 7 dB (a second event, a roll or a double member)"
+     }
+    ]
+   },
+   "peak_s": 0.102,
+   "onset_s": 0.002,
+   "file": "/Users/adult/Desktop/Video_Production/sessions/studio-audio-verification-20261130/audio/earshot-success.wav"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "model": "clap",
+    "file": "engines/earshot/models/clap/model.safetensors",
+    "bytes": 776327440,
+    "sha256": "c3d0e564a97cb5eccea412f11d5c51c8a1ccceb80c51e3c6957bb5a796b423b6",
+    "verified_provider_sha256": true,
+    "tensor_entries": 556
+  },
+  {
+    "model": "ast",
+    "file": "engines/earshot/models/ast/model.safetensors",
+    "bytes": 346404948,
+    "sha256": "ae0c1e2ad4e1381d851fa9bf298ba13ebc9c5a914cdee2dbe427a6583869924d",
+    "verified_provider_sha256": true,
+    "tensor_entries": 204
+  }
+]

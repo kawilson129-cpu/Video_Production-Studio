@@ -1,0 +1,12 @@
+{
+  "adapter": "native SVG + Sharp + FFmpeg; separate implementation of the approved storyboard",
+  "output": "sessions/derexi-graduation-2026/renders/DeRexi-15s-1080p60.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 900,
+  "duration": 15,
+  "audio": true,
+  "deterministic": true,
+  "elapsedSeconds": 252.66
+}

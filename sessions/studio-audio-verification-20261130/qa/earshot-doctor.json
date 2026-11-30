@@ -1,0 +1,111 @@
+{
+ "earshot": "1.0.0",
+ "python": "3.12.16",
+ "earshot_home": "/Users/adult/Desktop/Video_Production/engines/earshot/cache",
+ "threads": 2,
+ "precision": "fp32",
+ "clap_model": "/Users/adult/Desktop/Video_Production/engines/earshot/models/clap",
+ "ast_model": "/Users/adult/Desktop/Video_Production/engines/earshot/models/ast",
+ "packages": {
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "soundfile": "0.14.0",
+  "soxr": "1.2.0",
+  "numba": "0.68.1",
+  "librosa": "1.0.1",
+  "PIL": "13.0.0",
+  "matplotlib": "3.11.2",
+  "torch": "2.8.0",
+  "transformers": "4.57.3",
+  "mcp": "2.3.0",
+  "requests": "2.34.2"
+ },
+ "extras": {
+  "listen": true,
+  "measure": true,
+  "images": true,
+  "mcp": true,
+  "llm": true
+ },
+ "ffmpeg": "/Users/adult/Desktop/Video_Production/engines/earshot/bin/ffmpeg",
+ "ffprobe": "/Users/adult/Desktop/Video_Production/engines/earshot/bin/ffprobe",
+ "torch_cuda_used": false,
+ "offline": "EARSHOT_OFFLINE",
+ "models": {
+  "/Users/adult/Desktop/Video_Production/engines/earshot/models/clap": {
+   "revision": "local",
+   "cached": "cached",
+   "loads": null,
+   "weights": "model.safetensors",
+   "snapshot": "/Users/adult/Desktop/Video_Production/engines/earshot/models/clap",
+   "missing": []
+  },
+  "/Users/adult/Desktop/Video_Production/engines/earshot/models/ast": {
+   "revision": "local",
+   "cached": "cached",
+   "loads": null,
+   "weights": "model.safetensors",
+   "snapshot": "/Users/adult/Desktop/Video_Production/engines/earshot/models/ast",
+   "missing": []
+  }
+ },
+ "models_cached": {
+  "/Users/adult/Desktop/Video_Production/engines/earshot/models/clap": true,
+  "/Users/adult/Desktop/Video_Production/engines/earshot/models/ast": true
+ },
+ "llm_keys_present": {
+  "GEMINI_API_KEY": false,
+  "GOOGLE_API_KEY": false
+ },
+ "data_files": {
+  "vocab.json": true,
+  "vocab_stats.json": true,
+  "realness_model.json": true,
+  "launch_profile.json": true
+ },
+ "bank": {
+  "version": "forge_v2r6+forge04r1+fit1+pluck1",
+  "sounds": 252,
+  "types": {
+   "forge": 237,
+   "fit": 15
+  },
+  "pluck": 3,
+  "files": [
+   {
+    "file": "forge_v2.json",
+    "entries": 183
+   },
+   {
+    "file": "forge04.json",
+    "entries": 51
+   },
+   {
+    "file": "fit.json",
+    "entries": 15
+   },
+   {
+    "file": "pluck.json",
+    "entries": 3
+   }
+  ],
+  "extra": []
+ },
+ "clap_load_s": 35.9,
+ "clap_one_window_s": 0.72,
+ "clap_precision": "fp32",
+ "clap_revision": null,
+ "clap_weights": "model.safetensors",
+ "ast_load_s": 0.0,
+ "ast_one_window_s": 1.37,
+ "ast_revision": null,
+ "ast_weights": "model.safetensors",
+ "native_bf16": false,
+ "recipes": {
+  "cookbook": 99,
+  "sketches": 40
+ },
+ "problems": [],
+ "notes": [],
+ "summary": "earshot 1.0.0. Sound bank forge_v2r6+forge04r1+fit1+pluck1: 252 sounds (234 forge, 3 plucks, 15 fitted from CC0 recordings). Cookbook: 99 recipes built from the catalogue's parts (59 answer requests, 40 sketches; `earshot recipe --list`). earshot looks healthy."
+}

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeRexi · Policy &amp; Governance — Aurum Capital Bank</title>
+  <meta name="description" content="Internal policy search and incident assistance. Aurum Capital Bank.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Letterhead ---------------------------------------------------------- -->
+  <header class="letterhead" aria-label="Document letterhead">
+    <span>AURUM&nbsp;CAPITAL&nbsp;BANK</span>
+    <span class="lh-sub">Policy &amp; Governance Division</span>
+    <span class="lh-date js-today">—</span>
+    <span class="lh-class">INTERNAL</span>
+  </header>
+
+  <!-- Topbar --------------------------------------------------------------- -->
+  <div class="topbar-wrap">
+    <div class="topbar">
+      <div class="wordmark" role="presentation">
+        <svg class="wm-seal" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-width="1"/>
+          <circle cx="16" cy="16" r="10.5" fill="none" stroke="currentColor" stroke-width="0.6"/>
+          <path d="M16 9.5v13M9.5 16h13" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+        </svg>
+        <span class="wm-name"><i>De</i><b>Rexi</b></span>
+        <span class="wm-region">Policy &amp; Governance</span>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#assist" data-view="assist" class="nav-link is-current">Policy Assistant</a>
+        <a href="#library" data-view="library" class="nav-link">Policy Library</a>
+        <a href="#messages" data-view="messages" class="nav-link">Messages<span class="nav-badge is-hidden js-msg-badge" aria-label="Unread messages">0</span></a>
+        <a href="#dashboard" data-view="dashboard" class="nav-link js-gov-link is-hidden">Dashboard</a>
+        <a href="#governance" data-view="governance" class="nav-link js-gov-link is-hidden">Governance</a>
+        <a href="#pulse" data-view="pulse" class="nav-link">Pulse</a>
+        <a href="#routing" data-view="routing" class="nav-link js-routing-link is-hidden">Technical Routing</a>
+      </nav>
+
+      <button type="button" class="notify-btn js-notify" id="notify-btn" aria-label="Notifications" aria-expanded="false">
+        <svg viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 8a6 6 0 1 0-12 0c0 7-3 8-3 8h18s-3-1-3-8"/><path d="M10.3 21a2 2 0 0 0 3.4 0"/>
+        </svg>
+        <span class="notify-count is-hidden js-notify-count">0</span>
+      </button>
+
+      <button type="button" id="signout-btn" class="btn btn-ghost is-hidden">Sign out</button>
+      <div class="persona">
+        <label class="persona-label" for="persona-select">Signed in as</label>
+        <div class="select-shell">
+          <select id="persona-select" class="select persona-select" aria-label="Signed-in employee" disabled>
+            <option>Sign-in required</option>
+          </select>
+        </div>
+        <button type="button" class="btn btn-ghost btn-recon is-hidden" title="Choose an authorized identity" aria-label="Choose a different identity">
+          Change
+        </button>
+      </div>
+    </div>
+
+    <!-- In-app notifications (derived from unread threads) ------------------>
+    <div class="notify-panel is-hidden js-notify-panel" role="dialog" aria-label="Notifications">
+      <div class="notify-head">
+        <span class="notify-title">Notifications</span>
+        <button type="button" class="notify-close js-notify-close" aria-label="Close notifications">
+          <svg viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="notify-list js-notify-list"></div>
+      <div class="notify-foot js-notify-foot"></div>
+    </div>
+  </div>
+
+  <!-- App ------------------------------------------------------------------->
+  <main id="app" tabindex="-1"></main>
+
+  <!-- Letterhead footer ----------------------------------------------------->
+  <footer class="foot" aria-label="Page footer">
+    <span>AURUM&nbsp;CAPITAL&nbsp;BANK</span>
+    <span class="regs">Policy content follows federal banking regulation: GLBA / Reg&nbsp;P, Safeguards Rule, BSA/AML, CIP, SAR, OFAC, UDAAP, Reg&nbsp;Z, Reg&nbsp;B, Reg&nbsp;E&nbsp;&amp;&nbsp;CC.</span>
+    <span class="js-recon-mode">Live register</span>
+  </footer>
+
+  <!-- Toasts ---------------------------------------------------------------->
+  <div class="toast-region js-toasts" aria-live="polite" aria-atomic="false"></div>
+
+  <script src="governance.js"></script>
+  <script src="support.js"></script>
+  <script src="app.js"></script>
+  <script src="pulse.js"></script>
+</body>
+</html>

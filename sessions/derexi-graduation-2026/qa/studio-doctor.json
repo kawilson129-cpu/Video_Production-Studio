@@ -1,0 +1,23 @@
+{
+  "root": "/Users/adult/Desktop/Video_Production",
+  "node": "v26.7.0",
+  "platform": "darwin",
+  "arch": "arm64",
+  "sourceIsolation": "external sources read-only by workflow; no source dependencies",
+  "packages": [
+    {
+      "name": "remotion",
+      "version": "4.0.548"
+    },
+    {
+      "name": "hyperframes",
+      "version": "0.10.2"
+    },
+    {
+      "name": "openfilm",
+      "version": "0.5.0"
+    }
+  ],
+  "ffmpeg": "ffmpeg version n7.1 Copyright (c) 2000-2024 the FFmpeg developers",
+  "ffprobe": "ffprobe version n7.1 Copyright (c) 2007-2024 the FFmpeg developers"
+}

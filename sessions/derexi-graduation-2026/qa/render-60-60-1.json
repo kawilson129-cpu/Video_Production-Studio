@@ -1,0 +1,12 @@
+{
+  "adapter": "native SVG + Sharp + FFmpeg; separate implementation of the approved storyboard",
+  "output": "sessions/derexi-graduation-2026/qa/correction-clips/clip-01-native.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 96,
+  "duration": 1.6,
+  "audio": false,
+  "deterministic": true,
+  "elapsedSeconds": 14.108
+}

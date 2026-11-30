@@ -1,0 +1,73 @@
+[
+  {
+    "name": "clap",
+    "repository": "laion/larger_clap_general",
+    "revision": "16c8cc3159a3c8a31e8ff5ef1f66b0d9ab3667db",
+    "license": "Apache-2.0",
+    "files": [
+      {
+        "name": "config.json",
+        "sha256": "6268f76a067e3104bf9001e97d7dcc0fcfb16f3086cfb478ee72d95900d7fc1d",
+        "bytes": 643
+      },
+      {
+        "name": "merges.txt",
+        "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+        "bytes": 456318
+      },
+      {
+        "name": "model.safetensors",
+        "sha256": "c3d0e564a97cb5eccea412f11d5c51c8a1ccceb80c51e3c6957bb5a796b423b6",
+        "bytes": 776327440
+      },
+      {
+        "name": "preprocessor_config.json",
+        "sha256": "9739f58296aa6f9ac18008fd0150fb2649bc554985fbde86d0a4041c882ac753",
+        "bytes": 541
+      },
+      {
+        "name": "special_tokens_map.json",
+        "sha256": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f",
+        "bytes": 280
+      },
+      {
+        "name": "tokenizer.json",
+        "sha256": "dc239041d98de27ffc3975473a1a23e3db4c937b23c138c38bbc66588bd247e5",
+        "bytes": 2108774
+      },
+      {
+        "name": "tokenizer_config.json",
+        "sha256": "e2eb445cfdbf4711de620cbdf10478b0423950799e85652d9f28da47066ab86d",
+        "bytes": 1362
+      },
+      {
+        "name": "vocab.json",
+        "sha256": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e",
+        "bytes": 798293
+      }
+    ]
+  },
+  {
+    "name": "ast",
+    "repository": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "revision": "f826b80d28226b62986cc218e5cec390b1096902",
+    "license": "BSD-3-Clause",
+    "files": [
+      {
+        "name": "config.json",
+        "sha256": "a93d525511d77e8ecc933d09674b85099815bbbb417c228a4edd655e252fb9ff",
+        "bytes": 26763
+      },
+      {
+        "name": "model.safetensors",
+        "sha256": "ae0c1e2ad4e1381d851fa9bf298ba13ebc9c5a914cdee2dbe427a6583869924d",
+        "bytes": 346404948
+      },
+      {
+        "name": "preprocessor_config.json",
+        "sha256": "8d04ba5a9c6fca5d39d0de2b1fd05ecf79deb589fbba279728bbebac39934231",
+        "bytes": 297
+      }
+    ]
+  }
+]

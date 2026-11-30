@@ -1,0 +1,399 @@
+{
+  "sha": "edbfb105382f21507bad895d8b5f6e0faa67487c",
+  "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/trees/edbfb105382f21507bad895d8b5f6e0faa67487c",
+  "tree": [
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9a226c970f7cff039b86f38cfff962685790f2e7",
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/trees/9a226c970f7cff039b86f38cfff962685790f2e7"
+    },
+    {
+      "path": ".github/FUNDING.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84a0b6301ea1e2f0f7dde84e4e41d4d1c3514ca5",
+      "size": 20,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/84a0b6301ea1e2f0f7dde84e4e41d4d1c3514ca5"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3122e74e755a4120881ff92440d8c17344b2ade7",
+      "size": 50,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/3122e74e755a4120881ff92440d8c17344b2ade7"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f003f7cda767331f4ce51b7f034426d8a80d926",
+      "size": 1069,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/7f003f7cda767331f4ce51b7f034426d8a80d926"
+    },
+    {
+      "path": "NOTICE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "667c90624d172a140b61863e51e5931a9c2fa233",
+      "size": 3578,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/667c90624d172a140b61863e51e5931a9c2fa233"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85a3c4469ba81bc3e8a8519f871856eff12ba62e",
+      "size": 8350,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/85a3c4469ba81bc3e8a8519f871856eff12ba62e"
+    },
+    {
+      "path": "SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e0f5fb42c1929f2e206cdd98baa63bce4828081",
+      "size": 9088,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/2e0f5fb42c1929f2e206cdd98baa63bce4828081"
+    },
+    {
+      "path": "examples",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "af6cb9a372efe106f7ddd31d8e7a7e4e6ed90cca",
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/trees/af6cb9a372efe106f7ddd31d8e7a7e4e6ed90cca"
+    },
+    {
+      "path": "examples/film-preview.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f255d29dc3fd686eddad3e829e103db8e841c68d",
+      "size": 18350620,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/f255d29dc3fd686eddad3e829e103db8e841c68d"
+    },
+    {
+      "path": "examples/hoopoe-preview.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0333b76897cb77560933bd63feede9eb394fb352",
+      "size": 2175514,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/0333b76897cb77560933bd63feede9eb394fb352"
+    },
+    {
+      "path": "examples/one-shape-loop.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48dadd0bf4ac69a6b7186e6ef32a803ae6b22412",
+      "size": 3325266,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/48dadd0bf4ac69a6b7186e6ef32a803ae6b22412"
+    },
+    {
+      "path": "legacy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d2f1653160ce0c124297c225721a0417d176c6d4",
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/trees/d2f1653160ce0c124297c225721a0417d176c6d4"
+    },
+    {
+      "path": "legacy/CASE-STUDY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4cd2bfa0b728430565144d3ae71ee9f670f6f739",
+      "size": 13071,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/4cd2bfa0b728430565144d3ae71ee9f670f6f739"
+    },
+    {
+      "path": "legacy/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5979971a45011c66a7f9f47f90204669e636a358",
+      "size": 17779,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/5979971a45011c66a7f9f47f90204669e636a358"
+    },
+    {
+      "path": "legacy/assets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "76a922aaaa88eaf293d7375311423faa6ee61d65",
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/trees/76a922aaaa88eaf293d7375311423faa6ee61d65"
+    },
+    {
+      "path": "legacy/assets/BRIEF.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9c292e854c5b26bc45fd543ed08eb068b8f9fa2",
+      "size": 3065,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/b9c292e854c5b26bc45fd543ed08eb068b8f9fa2"
+    },
+    {
+      "path": "legacy/assets/STORYBOARD.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c196fe6906d6cfa2a23c6c90dd5bda0a8783cae3",
+      "size": 2805,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/c196fe6906d6cfa2a23c6c90dd5bda0a8783cae3"
+    },
+    {
+      "path": "legacy/assets/cues.example.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7dad42e8ff65949ff4daac2be06df0313f3d6895",
+      "size": 3266,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/7dad42e8ff65949ff4daac2be06df0313f3d6895"
+    },
+    {
+      "path": "legacy/assets/film.example.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ced9e2fd4bd8e33c53c6ed6254bb5b04c7c11034",
+      "size": 3518,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/ced9e2fd4bd8e33c53c6ed6254bb5b04c7c11034"
+    },
+    {
+      "path": "legacy/assets/frame-skeleton.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df89e68de226d0894505015372f0dd8e9d6b52d1",
+      "size": 17731,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/df89e68de226d0894505015372f0dd8e9d6b52d1"
+    },
+    {
+      "path": "legacy/evals",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "366fdb466996da79749e4025738f2335b855253c",
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/trees/366fdb466996da79749e4025738f2335b855253c"
+    },
+    {
+      "path": "legacy/evals/BASELINE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b2bd88416b7493bb2f7bbf0cb0f070392f7ae6d",
+      "size": 7721,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/1b2bd88416b7493bb2f7bbf0cb0f070392f7ae6d"
+    },
+    {
+      "path": "legacy/evals/evals.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c3b8271682691876588ab528cec0b9a88049f0e",
+      "size": 5410,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/2c3b8271682691876588ab528cec0b9a88049f0e"
+    },
+    {
+      "path": "legacy/film-preview.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84e08dcfeac38c4745eb8a68aa391b9d4bcb2eb9",
+      "size": 999152,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/84e08dcfeac38c4745eb8a68aa391b9d4bcb2eb9"
+    },
+    {
+      "path": "legacy/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ca338a7042ef73fb0f52d1c6c95d1fdbae47c1f8",
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/trees/ca338a7042ef73fb0f52d1c6c95d1fdbae47c1f8"
+    },
+    {
+      "path": "legacy/references/01-renderer-contract.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "459fdc704d55fa161770d6d9063741d156f68c24",
+      "size": 15108,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/459fdc704d55fa161770d6d9063741d156f68c24"
+    },
+    {
+      "path": "legacy/references/02-story-and-truth.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3293aa3dfb3b15f83862381787ee52652b8733ed",
+      "size": 21191,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/3293aa3dfb3b15f83862381787ee52652b8733ed"
+    },
+    {
+      "path": "legacy/references/03-word-locked-sync.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c2a032a4f02c9d4efd811f71b53118f9625dcd7",
+      "size": 9461,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/5c2a032a4f02c9d4efd811f71b53118f9625dcd7"
+    },
+    {
+      "path": "legacy/references/04-motion-grammar.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e9bbc1a969c4ce70aaa30377d62a625df81191e",
+      "size": 20027,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/5e9bbc1a969c4ce70aaa30377d62a625df81191e"
+    },
+    {
+      "path": "legacy/references/05-camera-3d-cursor.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94ac0478139c4e7a1d68f33978e15646968afec6",
+      "size": 12724,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/94ac0478139c4e7a1d68f33978e15646968afec6"
+    },
+    {
+      "path": "legacy/references/06-look-and-grade.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e0feaac9df6def6a74d483445f945ba2abeb911",
+      "size": 18729,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/8e0feaac9df6def6a74d483445f945ba2abeb911"
+    },
+    {
+      "path": "legacy/references/07-sound-and-master.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f6d7c5f1233568e792bf38537c2d5165ac010e1",
+      "size": 10514,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/4f6d7c5f1233568e792bf38537c2d5165ac010e1"
+    },
+    {
+      "path": "legacy/references/08-qa-and-direction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "baf57cd590a6dd41cc806aa486512206ca8e18e6",
+      "size": 11984,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/baf57cd590a6dd41cc806aa486512206ca8e18e6"
+    },
+    {
+      "path": "legacy/references/09-shot-catalog.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "158d37611f7659a39019d61edeb6ed398c786099",
+      "size": 39820,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/158d37611f7659a39019d61edeb6ed398c786099"
+    },
+    {
+      "path": "legacy/references/10-traps.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e1841bbc712089e474431ff3fd910eab9655261",
+      "size": 14957,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/4e1841bbc712089e474431ff3fd910eab9655261"
+    },
+    {
+      "path": "legacy/references/11-creative-direction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90cf1120ec408378194c5df5bc4e07224f897104",
+      "size": 17826,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/90cf1120ec408378194c5df5bc4e07224f897104"
+    },
+    {
+      "path": "legacy/references/12-deliverables.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e08299f150f34a2cba082dacca33adee6483787d",
+      "size": 7285,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/e08299f150f34a2cba082dacca33adee6483787d"
+    },
+    {
+      "path": "legacy/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4853c7867bab28a6111234a7b9cf22169a68db8d",
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/trees/4853c7867bab28a6111234a7b9cf22169a68db8d"
+    },
+    {
+      "path": "legacy/scripts/assemble.mjs",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "3e0aa8642ed24d911f90a431bfe605b44a4bb1b0",
+      "size": 9484,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/3e0aa8642ed24d911f90a431bfe605b44a4bb1b0"
+    },
+    {
+      "path": "legacy/scripts/level-sfx.mjs",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c77fd8725894ba464f680cf2a5076842f72b8e56",
+      "size": 8673,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/c77fd8725894ba464f680cf2a5076842f72b8e56"
+    },
+    {
+      "path": "legacy/scripts/master.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "8abe5f1a1168602b8c2ed3f188cc3c88c767888b",
+      "size": 3923,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/8abe5f1a1168602b8c2ed3f188cc3c88c767888b"
+    },
+    {
+      "path": "legacy/scripts/transitions.mjs",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "6423cb9196eabb50238304d5b15e632a19c3aa33",
+      "size": 7369,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/6423cb9196eabb50238304d5b15e632a19c3aa33"
+    },
+    {
+      "path": "legacy/scripts/verify-cue.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f0019fdaeaad00207a42cb56e32cf0e9b91285be",
+      "size": 3523,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/f0019fdaeaad00207a42cb56e32cf0e9b91285be"
+    },
+    {
+      "path": "legacy/scripts/wire-audio.mjs",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "480b5d3295412961ad26a7cb0a27d5d97b712ec3",
+      "size": 5434,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/480b5d3295412961ad26a7cb0a27d5d97b712ec3"
+    },
+    {
+      "path": "legacy/scripts/wire-grade.mjs",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "54cada2fd1c7acbc7ef7b62f27f06804524b919a",
+      "size": 9965,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/54cada2fd1c7acbc7ef7b62f27f06804524b919a"
+    },
+    {
+      "path": "legacy/scripts/word-timings.mjs",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "5ce4c8bb5b154c2d5830ef7f68beb5c53b196987",
+      "size": 4698,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/5ce4c8bb5b154c2d5830ef7f68beb5c53b196987"
+    },
+    {
+      "path": "legacy/still-1.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0813cdb95d1e2d2262d7050ac3d9af85f2328cce",
+      "size": 17336,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/0813cdb95d1e2d2262d7050ac3d9af85f2328cce"
+    },
+    {
+      "path": "references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9606a0318ef0fe4a25869a5bd8c7b01a0f991dc2",
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/trees/9606a0318ef0fe4a25869a5bd8c7b01a0f991dc2"
+    },
+    {
+      "path": "references/prompts.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88bcfcda54f6b9381b62c63dda154d54452add5b",
+      "size": 6923,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/88bcfcda54f6b9381b62c63dda154d54452add5b"
+    },
+    {
+      "path": "references/technique.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "07e25ce4decd36f51823d251eba9fab48a49d205",
+      "size": 5625,
+      "url": "https://api.github.com/repos/AbubakrChan/product-launch-motion/git/blobs/07e25ce4decd36f51823d251eba9fab48a49d205"
+    }
+  ],
+  "truncated": false
+}

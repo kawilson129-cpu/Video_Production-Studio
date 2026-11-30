@@ -1,0 +1,15 @@
+{
+  "earshot": {
+    "source": "https://github.com/Leonxlnx/earshot",
+    "observed_commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+    "archive_sha256": "2316b4fa19ddf48b9473ed59c394644968908d200b6c393304d1da4694624f0a",
+    "license": "MIT",
+    "mode": "isolated local CLI + listening models"
+  },
+  "openverse": {
+    "source": "https://github.com/WordPress/openverse",
+    "observed_commit": "3d6ea8b1f38e151416896556231b1cee727d8984",
+    "license": "MIT for server source; per-item license for media",
+    "mode": "hosted anonymous audio API adapter; selected source/docs retained; server stack not built"
+  }
+}

@@ -1,0 +1,13 @@
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-headers: DNT,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-origin: *
+access-control-expose-headers: Content-Length,Content-Range
+content-type: audio/mpeg
+date: Mon, 30 Nov 2026 21:17:00 GMT
+etag: "579d4085-10e4c"
+last-modified: Sun, 31 Jul 2016 00:04:21 GMT
+server: nginx/1.30.7
+content-length: 69196
+

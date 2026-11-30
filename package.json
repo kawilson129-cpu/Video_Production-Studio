@@ -1,0 +1,40 @@
+{
+  "name": "independent-video-production-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local, source-independent multi-engine video production studio",
+  "scripts": {
+    "new": "node scripts/studio.mjs new",
+    "preview": "node scripts/studio.mjs preview",
+    "render": "node scripts/studio.mjs render",
+    "frames": "node scripts/studio.mjs frames",
+    "doctor": "node scripts/studio.mjs doctor",
+    "skills": "node scripts/registry.mjs",
+    "check": "tsc --noEmit",
+    "audio:doctor": "node scripts/earshot.mjs doctor",
+    "audio:listen": "node scripts/earshot.mjs describe",
+    "audio:make": "node scripts/earshot.mjs make",
+    "audio:search": "node scripts/openverse.mjs search"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "@remotion/bundler": "4.0.548",
+    "remotion": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "hyperframes": "0.10.2",
+    "openfilm": "0.5.0",
+    "gsap": "3.15.0",
+    "playwright-core": "1.64.1",
+    "skills": "1.9.0",
+    "sharp": "0.35.6"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/node": "26.6.11"
+  }
+}

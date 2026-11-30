@@ -1,0 +1,46 @@
+{
+  "file": "sessions/derexi-graduation-2026/renders/DeRexi-A-New-Standard-1080p30.mp4",
+  "sha256": "5e5650c4b22295cd544e072ad6e6422f687f0446a80011e6375ed347bfe67382",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 60.066667,
+  "videoCodec": "h264",
+  "pixelFormat": "yuv420p",
+  "audio": {
+    "codec": "aac",
+    "sampleRate": 48000,
+    "channels": 2,
+    "duration": 60
+  },
+  "decodedFrames": 1802,
+  "expectedFrames": 1802,
+  "decodePassed": true,
+  "frameAnalysis": {
+    "analysisSize": "64\u00d736 RGB, every decoded frame",
+    "blackFrameThreshold": "mean channel value < 3/255",
+    "blackFrames": [],
+    "meanRange": [
+      24.82769097222222,
+      112.5441261574074
+    ],
+    "maximumFrameDifference": 0.02490354938271605,
+    "largeChanges": [],
+    "note": "Large changes are review markers, not automatic defects. Fine typography/clipping requires full-resolution visual review."
+  },
+  "loudness": {
+    "input_i": "-16.01",
+    "input_tp": "-2.61",
+    "input_lra": "4.30",
+    "input_thresh": "-26.05",
+    "output_i": "-14.99",
+    "output_tp": "-1.50",
+    "output_lra": "2.50",
+    "output_thresh": "-25.02",
+    "normalization_type": "dynamic",
+    "target_offset": "-1.01"
+  },
+  "listened": false,
+  "notes": "Encoded stream decoding and loudness measurements verified. Earshot short-audio smoke test passed separately; full-film model/human listening remains unverified.",
+  "passed": true
+}

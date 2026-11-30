@@ -1,0 +1,26 @@
+{
+  "default": "local-original-score",
+  "generation_requires_cost_approval": true,
+  "providers": {
+    "elevenlabs": {
+      "mode": "optional-hosted-mcp-or-sdk",
+      "skills": [
+        "text-to-speech",
+        "speech-to-text",
+        "sound-effects",
+        "music",
+        "creative-studio"
+      ],
+      "connection": "Codex plugin 0.4.0 installed and enabled; direct hosted MCP enabled; user reports completed OAuth. Active task tools not refreshed; live voice listing pending.",
+      "verified_generation": false
+    },
+    "fish-audio": {
+      "mode": "optional-hosted-mcp-or-raw-api",
+      "skills": [
+        "fish-audio-api"
+      ],
+      "connection": "enabled global MCP; user supplied successful OAuth log; tools not exposed in active turn",
+      "verified_generation": false
+    }
+  }
+}

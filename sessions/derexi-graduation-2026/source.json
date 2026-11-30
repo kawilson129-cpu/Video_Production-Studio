@@ -1,0 +1,191 @@
+{
+  "type": "local-directory",
+  "location": "/Users/adult/Desktop/Kiona-629/derexi-policy-pilot",
+  "repository": "https://github.com/kawilson129-cpu/Kiona-629",
+  "subdirectory": "derexi-policy-pilot",
+  "commit": "5659dc9fe05de31b18fca390e03130410922adf4",
+  "read_only": true,
+  "capture_mode": "existing isolated workflow screenshots + labeled historical public Pulse capture; source UI retained read-only as reference",
+  "assets": [
+    {
+      "source": "derexi-policy-pilot/backend/static/index.html",
+      "copy": "assets/source-ui/index.html",
+      "sha256": "fcd5be839d3bc617f0f00a8ab3859f0d46ba4e2d20a357e0088d72df254f5db1",
+      "kind": "authentic source UI; reference only",
+      "sensitivity": "inspected; fictional personas or public UI only",
+      "permission": "user-authorized production copy; underlying product rights retained by owner"
+    },
+    {
+      "source": "derexi-policy-pilot/backend/static/style.css",
+      "copy": "assets/source-ui/style.css",
+      "sha256": "1188011173b681f8df8fd2cacf9a94da5483b5747c6fa76eb0edcaa9ec274912",
+      "kind": "authentic source UI; reference only",
+      "sensitivity": "inspected; fictional personas or public UI only",
+      "permission": "user-authorized production copy; underlying product rights retained by owner"
+    },
+    {
+      "source": "derexi-policy-pilot/backend/static/auth.css",
+      "copy": "assets/source-ui/auth.css",
+      "sha256": "9d25399a197940f131610bd7db9621cc4b049cc70402c4c16925ac7df86e9b56",
+      "kind": "authentic source UI; reference only",
+      "sensitivity": "inspected; fictional personas or public UI only",
+      "permission": "user-authorized production copy; underlying product rights retained by owner"
+    },
+    {
+      "source": "derexi-policy-pilot/backend/static/app.js",
+      "copy": "assets/source-ui/app.js",
+      "sha256": "dd140564ed8ccc759332969f2aee5d1be3baa7672bff6d67848a479819de3a82",
+      "kind": "authentic source UI; reference only",
+      "sensitivity": "inspected; fictional personas or public UI only",
+      "permission": "user-authorized production copy; underlying product rights retained by owner"
+    },
+    {
+      "source": "derexi-policy-pilot/backend/static/governance.js",
+      "copy": "assets/source-ui/governance.js",
+      "sha256": "f92291a84751cc4d61605db30c3b6a17804fe41f0962b14af30e70566c97a443",
+      "kind": "authentic source UI; reference only",
+      "sensitivity": "inspected; fictional personas or public UI only",
+      "permission": "user-authorized production copy; underlying product rights retained by owner"
+    },
+    {
+      "source": "derexi-policy-pilot/backend/static/pulse.js",
+      "copy": "assets/source-ui/pulse.js",
+      "sha256": "7b2dd2249f4d4a1e1ed9e4508bd2a8c51112e3c238613ca1877ce57f61b691a1",
+      "kind": "authentic source UI; reference only",
+      "sensitivity": "inspected; fictional personas or public UI only",
+      "permission": "user-authorized production copy; underlying product rights retained by owner"
+    },
+    {
+      "source": "derexi-policy-pilot/backend/static/support.js",
+      "copy": "assets/source-ui/support.js",
+      "sha256": "fe4715d4b1b10f07ec97dded16674196f8ce3ef497e74f3a8b8ffea1bb31ed99",
+      "kind": "authentic source UI; reference only",
+      "sensitivity": "inspected; fictional personas or public UI only",
+      "permission": "user-authorized production copy; underlying product rights retained by owner"
+    },
+    {
+      "source": "derexi-policy-pilot/README.md",
+      "copy": "assets/source-ui/PRODUCT-README.md",
+      "sha256": "ceef419400757dfe147055d62c8c6bd533d1d706849c4f3a07731c65d08ee4e0",
+      "kind": "feature evidence",
+      "sensitivity": "inspected; fictional personas or public UI only",
+      "permission": "user-authorized production copy; underlying product rights retained by owner"
+    },
+    {
+      "source": "semester_5/DeRexi_Week 10/evidence/screenshots/02-assistant-feedback-fixture.png",
+      "copy": "public/screens/assistant.png",
+      "sha256": "8cdfc7ef4bf693d5f77864adc3d31dd11cb77a2f5b3cda5065bc3727e5734b14",
+      "kind": "authentic screenshot; test fixture except historical public Pulse",
+      "sensitivity": "inspected; fictional personas or public UI only",
+      "permission": "user-authorized production copy; underlying product rights retained by owner"
+    },
+    {
+      "source": "semester_5/DeRexi_Week 10/evidence/screenshots/04-employee-messaging-fixture.png",
+      "copy": "public/screens/messages.png",
+      "sha256": "a58db1d7e10eb53dc08ec776b860769df3b18131570bf81add26c0419c71e760",
+      "kind": "authentic screenshot; test fixture except historical public Pulse",
+      "sensitivity": "inspected; fictional personas or public UI only",
+      "permission": "user-authorized production copy; underlying product rights retained by owner"
+    },
+    {
+      "source": "semester_4/DeRexi_Week 8/evidence/screenshots/02-independent-peer-review.png",
+      "copy": "public/screens/governance.png",
+      "sha256": "cf5fd43f2e3998b6d95b86ea454febddb0ccb758d75cba56ba53c108a515299b",
+      "kind": "authentic independent peer review screenshot; isolated fixture",
+      "sensitivity": "inspected; fictional personas or public UI only",
+      "permission": "user-authorized production copy; underlying product rights retained by owner"
+    },
+    {
+      "source": "semester_4/DeRexi_Week 8/evidence/screenshots/10-policy-health-dashboard.png",
+      "copy": "public/screens/dashboard.png",
+      "sha256": "f33cad3db65072e72add9189d5373397b55b6373c224756b3366e3f3a8a30592",
+      "kind": "authentic screenshot; test fixture except historical public Pulse",
+      "sensitivity": "inspected; fictional personas or public UI only",
+      "permission": "user-authorized production copy; underlying product rights retained by owner"
+    },
+    {
+      "source": "semester_5/DeRexi_Week 11/evidence/final-integration-20261112/screenshots/01-reviewed-support-request.png",
+      "copy": "public/screens/incident.png",
+      "sha256": "b2309c8701d996b8747b7f39b2e97ca32cca68eebbea33ac1cf6d095d95d4266",
+      "kind": "authentic screenshot; test fixture except historical public Pulse",
+      "sensitivity": "inspected; fictional personas or public UI only",
+      "permission": "user-authorized production copy; underlying product rights retained by owner"
+    },
+    {
+      "source": "ai_api_intergration_1/AAI 1 Assignment 1/evidence/20261118-api/screenshots/03-get-pulse.png",
+      "copy": "public/screens/pulse.png",
+      "sha256": "eaa1039e35df7bd959b3ccf27301e5941795a84edc63bdd840ff0b638fe64de2",
+      "kind": "authentic screenshot; test fixture except historical public Pulse",
+      "sensitivity": "inspected; fictional personas or public UI only",
+      "permission": "user-authorized production copy; underlying product rights retained by owner"
+    },
+    {
+      "source": "semester_5/DeRexi_Week 10/evidence/screenshots/11-mobile-library-fixture.png",
+      "copy": "public/screens/library-mobile.png",
+      "sha256": "f33d655719f01bcd5ed6de65a3e4db1dc3b1f81cd76b086cebc9e28decab8a4d",
+      "kind": "authentic screenshot; test fixture except historical public Pulse",
+      "sensitivity": "inspected; fictional personas or public UI only",
+      "permission": "user-authorized production copy; underlying product rights retained by owner"
+    },
+    {
+      "source": "docs/assets/images/derexi-policy-pilot-hero.png",
+      "copy": "assets/brand-reference.png",
+      "sha256": "6d0a72ec1452d4cc465ea7ca2dd10dd2263f9af83a8976a35bc555a69d1998d8",
+      "kind": "owner-supplied branding reference; not used as claim artwork",
+      "sensitivity": "inspected; fictional personas or public UI only",
+      "permission": "user-authorized production copy; underlying product rights retained by owner"
+    },
+    {
+      "source": "derexi-policy-pilot/backend/main.py",
+      "sha256": "cdef2664b2b6bf27056dd127ed9a60a49b198bbdd80f6d1a204d3e518964a95b",
+      "kind": "read-only verification; not copied"
+    },
+    {
+      "source": "derexi-policy-pilot/backend/ai.py",
+      "sha256": "0501e2ad83869219c27b346eaa87839b92bc7243b70c53e22ca4a7a73528a49e",
+      "kind": "read-only verification; not copied"
+    },
+    {
+      "source": "derexi-policy-pilot/backend/messaging.py",
+      "sha256": "04bad18f53570abd196e96567f81cd21bb55edb42a6ee12e3cae8c7d24cc2682",
+      "kind": "read-only verification; not copied"
+    },
+    {
+      "source": "derexi-policy-pilot/backend/scoped_dashboard.py",
+      "sha256": "734c8b7d5824c20a9653792a8c592b8a3242487ee038dec0d4ef5b749c453e34",
+      "kind": "read-only verification; not copied"
+    },
+    {
+      "source": "derexi-policy-pilot/backend/security.py",
+      "sha256": "c0ca629a4004cb5715ff437626b30917038fd8dfb5829491057eb8d22d980a58",
+      "kind": "read-only verification; not copied"
+    },
+    {
+      "source": "derexi-policy-pilot/backend/pulse/service.py",
+      "sha256": "dce92f929d58543ecb5a56782faf9f3383ca6e5ebeb447d2055277b3c2acdb5d",
+      "kind": "read-only verification; not copied"
+    },
+    {
+      "source": "derexi-policy-pilot/backend/pulse/__init__.py",
+      "sha256": "e6495fd036f4bc43f2adbddb66a9e1131bf23d528f920102447f5c867dabe953",
+      "kind": "read-only verification; not copied"
+    },
+    {
+      "source": "derexi-policy-pilot/backend/pulse/sources.py",
+      "sha256": "019a4d1b84d0786dbe4fbe83a3cb155ffa3ae7ed4ab26e8049bda8b15997adef",
+      "kind": "read-only verification; not copied"
+    },
+    {
+      "source": "derexi-policy-pilot/backend/pulse/routes.py",
+      "sha256": "7d9a85ffd3ae457a2f1f30e6aea44c5520cb162f78d8c0ed5935ebc5475fd9c2",
+      "kind": "read-only verification; not copied"
+    },
+    {
+      "source": "semester_4/DeRexi_Week 8/governance-workspace/evidence/screenshots/09-imported-revision-preview.png",
+      "copy": "public/screens/library.png",
+      "sha256": "50202ec59c50ab104e5e8b7763170b634298b6de2ea2f8576d5ebfea6d07a4f6",
+      "kind": "authentic Policy Library preview inside document workspace; isolated fixture",
+      "sensitivity": "visually inspected; synthetic policy text and fictional persona"
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "version": 2,
+  "skills": {
+    "agents": {
+      "source": "./engines/vendor/elevenlabs-skills",
+      "sourceType": "local",
+      "computedHash": "2ca8e9f8b520a98cbe5e032e12f28776e9474b90ade8ae67c5bc5d230ebdd75f",
+      "installMode": "copy"
+    },
+    "agents-platform": {
+      "source": "./engines/vendor/elevenlabs-plugin/skills/mcp",
+      "sourceType": "local",
+      "computedHash": "3684ff5060ebb44252c82049fdf2ccfe17591dd36747813a55326c45e53e5c2d",
+      "installMode": "copy"
+    },
+    "bang-motion": {
+      "source": "./engines/vendor/bang-motion",
+      "sourceType": "local",
+      "computedHash": "c83f81593fa6a25c8949b2ab95d8ef5c31da61e60a6d238902e6d1c8c8a2b8f4",
+      "installMode": "copy"
+    },
+    "canvas": {
+      "source": "./engines/vendor/openfilm/plugins/canvas/skills",
+      "sourceType": "local",
+      "computedHash": "e57284d3fabd2c5eee4df60da21760cd40225081ec68805212f788fb2073f279",
+      "installMode": "copy"
+    },
+    "creative-studio": {
+      "source": "./engines/vendor/elevenlabs-plugin/skills/mcp",
+      "sourceType": "local",
+      "computedHash": "84aa1572bdb967918d5728aa54d9881b7ca4873754806bf5423ca1c274d62045",
+      "installMode": "copy"
+    },
+    "dubbing": {
+      "source": "./engines/vendor/elevenlabs-skills",
+      "sourceType": "local",
+      "computedHash": "02199ec6cbcb7387988149082c8a4412a0cf66f8feb85e26c77771cb487df798",
+      "installMode": "copy"
+    },
+    "earshot": {
+      "source": "./engines/vendor/earshot/skills",
+      "sourceType": "local",
+      "computedHash": "4ce67786e15c6018bd50254c159494d6d70c6b051177fc4b4f9aadd5390872d7",
+      "installMode": "copy"
+    },
+    "figma": {
+      "source": "./engines/vendor/hyperframes/skills",
+      "sourceType": "local",
+      "computedHash": "8b33ef0be9ae3900b94dc6ad05b592bb8be200b1ca2b70ae74b615945f4419b2",
+      "installMode": "copy"
+    },
+    "film": {
+      "source": "./engines/vendor/openfilm/plugins/film/skills",
+      "sourceType": "local",
+      "computedHash": "85ef7be8d09cee50ca9beeef4b98c52c619283787bd018882c12d30866e13815",
+      "installMode": "copy"
+    },
+    "fish-audio-api": {
+      "source": "./engines/vendor/fish-audio-api",
+      "sourceType": "local",
+      "computedHash": "680c4b1b3c351c08c1059d81c6a3e8aad143acff25c5d31e37514e252cd064c0",
+      "installMode": "copy"
+    },
+    "hyperframes": {
+      "source": "./engines/vendor/hyperframes/skills",
+      "sourceType": "local",
+      "computedHash": "34a98746f7e7574c02e54b96353bc4a5a082eae18804ff67c35047d0f3457d72",
+      "installMode": "copy"
+    },
+    "hyperframes-cli": {
+      "source": "./engines/vendor/hyperframes/skills",
+      "sourceType": "local",
+      "computedHash": "6efc9093486f52f30e578a91f597d8b8a9b07bb29ec639487d811e5097c2fcc6",
+      "installMode": "copy"
+    },
+    "hyperframes-registry": {
+      "source": "./engines/vendor/hyperframes/skills",
+      "sourceType": "local",
+      "computedHash": "6867a66011b2cda40600cc9bff07e89197b756e6aa77861d884285ba7a869361",
+      "installMode": "copy"
+    },
+    "media": {
+      "source": "./engines/vendor/openfilm/plugins/media/skills",
+      "sourceType": "local",
+      "computedHash": "6fba76d7c0f8efdaa477a502cca46bdecce3dbfe258c7dd6164264fe93c520c8",
+      "installMode": "copy"
+    },
+    "media-use": {
+      "source": "./engines/vendor/hyperframes/skills",
+      "sourceType": "local",
+      "computedHash": "da6553f14acfd8b1e66382657ec9945476e819ce84da939f9cba8bec072136bd",
+      "installMode": "copy"
+    },
+    "music": {
+      "source": "./engines/vendor/elevenlabs-skills",
+      "sourceType": "local",
+      "computedHash": "526c5156d1c711c459c6ad8688a8bee245a6605545a59c0c46decc948337a701",
+      "installMode": "copy"
+    },
+    "onboarding": {
+      "source": "./engines/vendor/elevenlabs-skills",
+      "sourceType": "local",
+      "computedHash": "0d119f0575e5b6f50528af2d0284cfbd0786935ccb130ad279b47ae3ea9d5a3d",
+      "installMode": "copy"
+    },
+    "openfilm": {
+      "source": "./engines/vendor/openfilm/skills",
+      "sourceType": "local",
+      "computedHash": "11849765a5732cb67fa73f1ae58380102d96b84a265c1d4f65a411d5d45a84ff",
+      "installMode": "copy"
+    },
+    "openmotion": {
+      "source": "./engines/vendor/openmotion/skills",
+      "sourceType": "local",
+      "computedHash": "4da46ed5aac75ff1b52478d35aa54b62b68a046e9901c2ad233071ad9167135c",
+      "installMode": "copy"
+    },
+    "openmotion-design": {
+      "source": "./engines/vendor/openmotion/skills",
+      "sourceType": "local",
+      "computedHash": "f307d3c689a2636f2118e2445edc2d45e6ebcaf4ab52d7368b5148731a5a2034",
+      "installMode": "copy"
+    },
+    "openmotion-director": {
+      "source": "./engines/vendor/openmotion/skills",
+      "sourceType": "local",
+      "computedHash": "2ff6f582b1ca629499bbb2a2e03a84f3fd1f0475fe08a9aecc69bcbfcb4c1b0f",
+      "installMode": "copy"
+    },
+    "openmotion-game": {
+      "source": "./engines/vendor/openmotion/skills",
+      "sourceType": "local",
+      "computedHash": "6635579718b3431768075825de711bc8c54fade18088fa4d5fb6368d27212fa9",
+      "installMode": "copy"
+    },
+    "openmotion-media": {
+      "source": "./engines/vendor/openmotion/skills",
+      "sourceType": "local",
+      "computedHash": "93708805aca8f2042520085581e9dbd1ce6aef8505b7e089599cec7a6eddf21e",
+      "installMode": "copy"
+    },
+    "openmotion-production": {
+      "source": "./engines/vendor/openmotion/skills",
+      "sourceType": "local",
+      "computedHash": "f206ea37a9a588c27402cca2dbff6eea4f03098998e4a5f3115bd9d035752a1e",
+      "installMode": "copy"
+    },
+    "openmotion-recreate": {
+      "source": "./engines/vendor/openmotion/skills",
+      "sourceType": "local",
+      "computedHash": "424d5406ae02e413c5afcb02baebb0515c2d6d80e3f070f0c05b0e7516894b04",
+      "installMode": "copy"
+    },
+    "openmotion-template-to-video": {
+      "source": "./engines/vendor/openmotion/skills",
+      "sourceType": "local",
+      "computedHash": "6c84df3909908ef068a97693ffed3a2358ddfa1c1fde9fd316beb04936628e22",
+      "installMode": "copy"
+    },
+    "openmotion-video-to-template": {
+      "source": "./engines/vendor/openmotion/skills",
+      "sourceType": "local",
+      "computedHash": "14a575bb6a2bbc35a5eab050c0292041b8644bf93b825fe97ba2dbd6acadb8e9",
+      "installMode": "copy"
+    },
+    "product-launch-motion": {
+      "source": "./engines/vendor/product-launch-motion",
+      "sourceType": "local",
+      "computedHash": "970e0dd361aee5afd524d4f5e9dcbf8fd9ac1eddc494d758f20e8c67e676071c",
+      "installMode": "copy"
+    },
+    "real-sound": {
+      "source": "./engines/vendor/earshot/skills",
+      "sourceType": "local",
+      "computedHash": "0caed483c0c11a7b3dcc7e449d2856a1845a9ea13251f2708ff0e9c4397045fb",
+      "installMode": "copy"
+    },
+    "realtime": {
+      "source": "./engines/vendor/elevenlabs-skills",
+      "sourceType": "local",
+      "computedHash": "8e31cd0fe0f10c17bad926431d993b61a52368498df43b8f1f89479543ffd6d3",
+      "installMode": "copy"
+    },
+    "remotion-best-practices": {
+      "source": "./engines/vendor/remotion/packages/skills/skills",
+      "sourceType": "local",
+      "computedHash": "ceb85701de27e303ac0a665a505a34dcaead86b59c453340db8f2a0345a7ea5b",
+      "installMode": "copy"
+    },
+    "remotion-captions": {
+      "source": "./engines/vendor/remotion/packages/skills/skills",
+      "sourceType": "local",
+      "computedHash": "4f6956f695a00f0ff9bbd7a38d177d2cecb899f33e883c3788b2bfc82bd15bae",
+      "installMode": "copy"
+    },
+    "remotion-create": {
+      "source": "./engines/vendor/remotion/packages/skills/skills",
+      "sourceType": "local",
+      "computedHash": "469a7fbb3bd97749aecbdb41d0d7117e0af375e8ead31f574fb2e84bc4681de4",
+      "installMode": "copy"
+    },
+    "remotion-docs": {
+      "source": "./engines/vendor/remotion/packages/skills/skills",
+      "sourceType": "local",
+      "computedHash": "421c0f26cf0ceb74274e948111d8a4c004389e579eaedfc4c9c71d5787f4e0d8",
+      "installMode": "copy"
+    },
+    "remotion-elements": {
+      "source": "./engines/vendor/remotion/packages/skills/skills",
+      "sourceType": "local",
+      "computedHash": "354efeaf3192f68e5871693bfc56dc8fb41e8cdcb97f1cd901579d7dd63c5955",
+      "installMode": "copy"
+    },
+    "remotion-interactivity": {
+      "source": "./engines/vendor/remotion/packages/skills/skills",
+      "sourceType": "local",
+      "computedHash": "50f7947bb449db18e9e29f0e895f362737aa4357e3e362bb24551966a94aeede",
+      "installMode": "copy"
+    },
+    "remotion-license": {
+      "source": "./engines/vendor/remotion/packages/skills/skills",
+      "sourceType": "local",
+      "computedHash": "5d3a19b97bd660a9385e73449a8c299da29b04d7e586fffcc79d674cc2739b68",
+      "installMode": "copy"
+    },
+    "remotion-maps": {
+      "source": "./engines/vendor/remotion/packages/skills/skills",
+      "sourceType": "local",
+      "computedHash": "d6b23822fcfee329d6ff9968a819cd9bf79101b6ab4ede1bccab3baa6e8daf28",
+      "installMode": "copy"
+    },
+    "remotion-markup": {
+      "source": "./engines/vendor/remotion/packages/skills/skills",
+      "sourceType": "local",
+      "computedHash": "8bcb4add56a79bc7f9df92d4dedac3501f39a6c837757da5c0f40ea3356bf624",
+      "installMode": "copy"
+    },
+    "remotion-multimedia": {
+      "source": "./engines/vendor/remotion/packages/skills/skills",
+      "sourceType": "local",
+      "computedHash": "ec31ec0e8abc753ad4970e7cb02a0902c97604d63654ad1aec198cf38145e78c",
+      "installMode": "copy"
+    },
+    "remotion-render": {
+      "source": "./engines/vendor/remotion/packages/skills/skills",
+      "sourceType": "local",
+      "computedHash": "f11f01e2c9baf30954bd80bc35fd689605be32437e240ebadbe1141930513b28",
+      "installMode": "copy"
+    },
+    "remotion-saas": {
+      "source": "./engines/vendor/remotion/packages/skills/skills",
+      "sourceType": "local",
+      "computedHash": "a694dda7068212556887841bbab19b9bc5c3cd24a271ee685bc7a39e2633c64d",
+      "installMode": "copy"
+    },
+    "remotion-studio": {
+      "source": "./engines/vendor/remotion/packages/skills/skills",
+      "sourceType": "local",
+      "computedHash": "10de2ae3b62ebe39c78f9afed012b1829baeba2982522f359f705c2e0de14b5b",
+      "installMode": "copy"
+    },
+    "remotion-to-hyperframes": {
+      "source": "./engines/vendor/hyperframes/skills",
+      "sourceType": "local",
+      "computedHash": "9fe6e78f8a3730a6365cf27127e393b75de28b70f1958595fe423f2b5fd2866e",
+      "installMode": "copy"
+    },
+    "remotion-upgrade": {
+      "source": "./engines/vendor/remotion/packages/skills/skills",
+      "sourceType": "local",
+      "computedHash": "66fa41fe8d56f3ebf5bd0edc5933e87f73df19d09d12d063bd35193bc4336fa7",
+      "installMode": "copy"
+    },
+    "reverse-any-video": {
+      "source": "./engines/vendor/hyperframes/skills",
+      "sourceType": "local",
+      "computedHash": "221f106c2b350432e566d8469f91c914978a868becd7fffe72f312ae105d1297",
+      "installMode": "copy"
+    },
+    "setup-api-key": {
+      "source": "./engines/vendor/elevenlabs-skills",
+      "sourceType": "local",
+      "computedHash": "a2ba053366a4c07c6f845c3673f6d2aea97a8a9a45f91806c80405f8bf429af8",
+      "installMode": "copy"
+    },
+    "slideshow": {
+      "source": "./engines/vendor/hyperframes/skills",
+      "sourceType": "local",
+      "computedHash": "a7d87591e3b0ff9eaba32df4ca4dc6d46fbb8824751a37f5cede2cda20d434e5",
+      "installMode": "copy"
+    },
+    "sound-effects": {
+      "source": "./engines/vendor/elevenlabs-skills",
+      "sourceType": "local",
+      "computedHash": "5c0a1d653194633986f9887c599f3f98c595bce0fcb0e16dc5d90935ec65a6df",
+      "installMode": "copy"
+    },
+    "speech-engine": {
+      "source": "./engines/vendor/elevenlabs-skills",
+      "sourceType": "local",
+      "computedHash": "8c6eefc33160da76ce84dba3ac99ac537f6ed8e51c6cb59a9c9b8726d01ecefe",
+      "installMode": "copy"
+    },
+    "speech-to-text": {
+      "source": "./engines/vendor/elevenlabs-skills",
+      "sourceType": "local",
+      "computedHash": "d0f943e97c587802f1ff2f53a107eafc6492f4bc07b433208ef526a9c0d5627b",
+      "installMode": "copy"
+    },
+    "style-sampling": {
+      "source": "./engines/vendor/hyperframes/skills",
+      "sourceType": "local",
+      "computedHash": "433d429c44c3e43028f804b4f6a933994d1a7f2c891faef26ec04d42b26cefa2",
+      "installMode": "copy"
+    },
+    "text-to-speech": {
+      "source": "./engines/vendor/elevenlabs-skills",
+      "sourceType": "local",
+      "computedHash": "fec523d1f12af3c06c94783129f2d556fafc9309ee3f13578170f7ef33c5f97e",
+      "installMode": "copy"
+    },
+    "voice-changer": {
+      "source": "./engines/vendor/elevenlabs-skills",
+      "sourceType": "local",
+      "computedHash": "c7dbca7fbc40c9216f0065d2d4aaa015e297280922dec2a6659a3ffd4d3b416c",
+      "installMode": "copy"
+    },
+    "voice-isolator": {
+      "source": "./engines/vendor/elevenlabs-skills",
+      "sourceType": "local",
+      "computedHash": "8bc07ba491ce751835f29027fb879f54e518851bcb60fd29d1e0c39cc3a2547d",
+      "installMode": "copy"
+    }
+  }
+}

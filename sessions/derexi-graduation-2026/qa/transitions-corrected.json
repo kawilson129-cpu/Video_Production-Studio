@@ -1,0 +1,183 @@
+{
+  "fixes": [
+    [
+      12.6,
+      14.2
+    ],
+    [
+      20.5,
+      20.8
+    ],
+    [
+      27,
+      27.3
+    ],
+    [
+      30.15,
+      30.45
+    ],
+    [
+      34.65,
+      34.95
+    ],
+    [
+      39.1,
+      39.4
+    ],
+    [
+      42.5,
+      42.8
+    ],
+    [
+      46.15,
+      46.45
+    ],
+    [
+      49.55,
+      49.85
+    ],
+    [
+      55.15,
+      56.5
+    ]
+  ],
+  "method": "Re-rendered only affected SVG ranges; preserved original timing and frames elsewhere. Uniform BT.709 limited-range H.264 encode, concatenated with original local score. Short cuts derive from corrected master.",
+  "segments": [
+    {
+      "start": 0,
+      "end": 12.6,
+      "patch": false,
+      "file": "clip-00.mp4"
+    },
+    {
+      "start": 12.6,
+      "end": 14.2,
+      "patch": true,
+      "index": 0,
+      "file": "clip-01.mp4"
+    },
+    {
+      "start": 14.2,
+      "end": 20.5,
+      "patch": false,
+      "file": "clip-02.mp4"
+    },
+    {
+      "start": 20.5,
+      "end": 20.8,
+      "patch": true,
+      "index": 1,
+      "file": "clip-03.mp4"
+    },
+    {
+      "start": 20.8,
+      "end": 27,
+      "patch": false,
+      "file": "clip-04.mp4"
+    },
+    {
+      "start": 27,
+      "end": 27.3,
+      "patch": true,
+      "index": 2,
+      "file": "clip-05.mp4"
+    },
+    {
+      "start": 27.3,
+      "end": 30.15,
+      "patch": false,
+      "file": "clip-06.mp4"
+    },
+    {
+      "start": 30.15,
+      "end": 30.45,
+      "patch": true,
+      "index": 3,
+      "file": "clip-07.mp4"
+    },
+    {
+      "start": 30.45,
+      "end": 34.65,
+      "patch": false,
+      "file": "clip-08.mp4"
+    },
+    {
+      "start": 34.65,
+      "end": 34.95,
+      "patch": true,
+      "index": 4,
+      "file": "clip-09.mp4"
+    },
+    {
+      "start": 34.95,
+      "end": 39.1,
+      "patch": false,
+      "file": "clip-10.mp4"
+    },
+    {
+      "start": 39.1,
+      "end": 39.4,
+      "patch": true,
+      "index": 5,
+      "file": "clip-11.mp4"
+    },
+    {
+      "start": 39.4,
+      "end": 42.5,
+      "patch": false,
+      "file": "clip-12.mp4"
+    },
+    {
+      "start": 42.5,
+      "end": 42.8,
+      "patch": true,
+      "index": 6,
+      "file": "clip-13.mp4"
+    },
+    {
+      "start": 42.8,
+      "end": 46.15,
+      "patch": false,
+      "file": "clip-14.mp4"
+    },
+    {
+      "start": 46.15,
+      "end": 46.45,
+      "patch": true,
+      "index": 7,
+      "file": "clip-15.mp4"
+    },
+    {
+      "start": 46.45,
+      "end": 49.55,
+      "patch": false,
+      "file": "clip-16.mp4"
+    },
+    {
+      "start": 49.55,
+      "end": 49.85,
+      "patch": true,
+      "index": 8,
+      "file": "clip-17.mp4"
+    },
+    {
+      "start": 49.85,
+      "end": 55.15,
+      "patch": false,
+      "file": "clip-18.mp4"
+    },
+    {
+      "start": 55.15,
+      "end": 56.5,
+      "patch": true,
+      "index": 9,
+      "file": "clip-19.mp4"
+    },
+    {
+      "start": 56.5,
+      "end": 60,
+      "patch": false,
+      "file": "clip-20.mp4"
+    }
+  ]
+}

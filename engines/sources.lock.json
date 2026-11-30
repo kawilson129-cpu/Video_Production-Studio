@@ -1,0 +1,62 @@
+[
+  {
+    "name": "remotion",
+    "repository": "remotion-dev/remotion",
+    "commit": "5dc79e68e4d0e7d900b20fab35bc8c5497ccf475",
+    "observed_head_archive_sha256": "d74058a378f7d3443c8534beec5826bc0d8ba2ab2bdff688aeed67d1692b9291",
+    "tree_file": "reference-library/upstream/remotion/tree.json"
+  },
+  {
+    "name": "hyperframes",
+    "repository": "heygen-com/hyperframes",
+    "commit": "ef8726bc39a62f735b013b8f8b935f0ce6261990",
+    "observed_head_archive_sha256": "8fca2774a7fb4199bfcf49741012c8f3920223e3fe0fb99eeee01ab012bcfd01",
+    "tree_file": "reference-library/upstream/hyperframes/tree.json"
+  },
+  {
+    "name": "openfilm",
+    "repository": "openfilm/openfilm",
+    "commit": "c78f6b00a8d39e6cf8ae91fae832d6853c1e23af",
+    "observed_head_archive_sha256": "a9c1ea4f899535697928a1c2622a018785f4f8d4ec968c0d5730e1829f29e917",
+    "tree_file": "reference-library/upstream/openfilm/tree.json"
+  },
+  {
+    "name": "openmotion",
+    "repository": "nexu-io/openmotion",
+    "commit": "895ce6ba53627e11e3ecac4376ac0254051c3b8c",
+    "observed_head_archive_sha256": "604f12f978e80fb9e5f1e1f2e34b78aebfad46fb60a0e7e8e0bb49144fbb13f9",
+    "tree_file": "reference-library/upstream/openmotion/tree.json"
+  },
+  {
+    "name": "bang-motion",
+    "repository": "bangtutorial/bang-motion",
+    "commit": "c1aa65e921c970d858705fcb4a53a8294d1a4131",
+    "observed_head_archive_sha256": "65195e178262a8d51760e60f89f7e5839215df712ab10fe20fa45ede43e0c145",
+    "tree_file": "reference-library/upstream/bang-motion/tree.json"
+  },
+  {
+    "name": "product-launch-motion",
+    "repository": "AbubakrChan/product-launch-motion",
+    "commit": "edbfb105382f21507bad895d8b5f6e0faa67487c",
+    "observed_head_archive_sha256": "d94990809e45fdfe020f67ce721a30566cf9f4e3b585e7598cf56e4a6147e863",
+    "tree_file": "reference-library/upstream/product-launch-motion/tree.json"
+  },
+  {
+    "name": "awesome-opus5-5-videos",
+    "repository": "yihui-dev/awesome-opus5-5-videos",
+    "commit": "92aee2f586ac0715cb3cbcb6384834f98a33383d",
+    "observed_head_archive_sha256": "eb6a8429e02224233ba018f2b92b49a4dd0cb2dee7703680002be29038dcb441",
+    "tree_file": "reference-library/upstream/awesome-opus5-5-videos/tree.json"
+  },
+  {
+    "name": "earshot",
+    "repository": "Leonxlnx/earshot",
+    "commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+    "observed_head_archive_sha256": "2316b4fa19ddf48b9473ed59c394644968908d200b6c393304d1da4694624f0a"
+  },
+  {
+    "name": "openverse",
+    "repository": "WordPress/openverse",
+    "commit": "3d6ea8b1f38e151416896556231b1cee727d8984"
+  }
+]

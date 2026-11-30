@@ -1,0 +1,19 @@
+{
+  "sourceMeasurement": {
+    "input_i": "-24.04",
+    "input_tp": "-10.19",
+    "input_lra": "2.80",
+    "input_thresh": "-34.13",
+    "output_i": "-15.45",
+    "output_tp": "-1.50",
+    "output_lra": "2.40",
+    "output_thresh": "-25.54",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.55"
+  },
+  "gainDb": 8.04,
+  "targetIntegratedLUFS": -16,
+  "peakCeilingDBTP": -1.8,
+  "method": "constant gain; original musical dynamics retained; video copied losslessly",
+  "file": "sessions/derexi-graduation-2026/renders/DeRexi-15s-1080p60.mp4"
+}

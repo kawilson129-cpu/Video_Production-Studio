@@ -1,0 +1,128 @@
+{
+  "source_unchanged": true,
+  "copies_match": true,
+  "checked": 26,
+  "results": [
+    {
+      "source": "derexi-policy-pilot/backend/static/index.html",
+      "source_unchanged": true,
+      "copy_matches": true
+    },
+    {
+      "source": "derexi-policy-pilot/backend/static/style.css",
+      "source_unchanged": true,
+      "copy_matches": true
+    },
+    {
+      "source": "derexi-policy-pilot/backend/static/auth.css",
+      "source_unchanged": true,
+      "copy_matches": true
+    },
+    {
+      "source": "derexi-policy-pilot/backend/static/app.js",
+      "source_unchanged": true,
+      "copy_matches": true
+    },
+    {
+      "source": "derexi-policy-pilot/backend/static/governance.js",
+      "source_unchanged": true,
+      "copy_matches": true
+    },
+    {
+      "source": "derexi-policy-pilot/backend/static/pulse.js",
+      "source_unchanged": true,
+      "copy_matches": true
+    },
+    {
+      "source": "derexi-policy-pilot/backend/static/support.js",
+      "source_unchanged": true,
+      "copy_matches": true
+    },
+    {
+      "source": "derexi-policy-pilot/README.md",
+      "source_unchanged": true,
+      "copy_matches": true
+    },
+    {
+      "source": "semester_5/DeRexi_Week 10/evidence/screenshots/02-assistant-feedback-fixture.png",
+      "source_unchanged": true,
+      "copy_matches": true
+    },
+    {
+      "source": "semester_5/DeRexi_Week 10/evidence/screenshots/04-employee-messaging-fixture.png",
+      "source_unchanged": true,
+      "copy_matches": true
+    },
+    {
+      "source": "semester_4/DeRexi_Week 8/evidence/screenshots/02-independent-peer-review.png",
+      "source_unchanged": true,
+      "copy_matches": true
+    },
+    {
+      "source": "semester_4/DeRexi_Week 8/evidence/screenshots/10-policy-health-dashboard.png",
+      "source_unchanged": true,
+      "copy_matches": true
+    },
+    {
+      "source": "semester_5/DeRexi_Week 11/evidence/final-integration-20261112/screenshots/01-reviewed-support-request.png",
+      "source_unchanged": true,
+      "copy_matches": true
+    },
+    {
+      "source": "ai_api_intergration_1/AAI 1 Assignment 1/evidence/20261118-api/screenshots/03-get-pulse.png",
+      "source_unchanged": true,
+      "copy_matches": true
+    },
+    {
+      "source": "semester_5/DeRexi_Week 10/evidence/screenshots/11-mobile-library-fixture.png",
+      "source_unchanged": true,
+      "copy_matches": true
+    },
+    {
+      "source": "docs/assets/images/derexi-policy-pilot-hero.png",
+      "source_unchanged": true,
+      "copy_matches": true
+    },
+    {
+      "source": "derexi-policy-pilot/backend/main.py",
+      "source_unchanged": true
+    },
+    {
+      "source": "derexi-policy-pilot/backend/ai.py",
+      "source_unchanged": true
+    },
+    {
+      "source": "derexi-policy-pilot/backend/messaging.py",
+      "source_unchanged": true
+    },
+    {
+      "source": "derexi-policy-pilot/backend/scoped_dashboard.py",
+      "source_unchanged": true
+    },
+    {
+      "source": "derexi-policy-pilot/backend/security.py",
+      "source_unchanged": true
+    },
+    {
+      "source": "derexi-policy-pilot/backend/pulse/service.py",
+      "source_unchanged": true
+    },
+    {
+      "source": "derexi-policy-pilot/backend/pulse/__init__.py",
+      "source_unchanged": true
+    },
+    {
+      "source": "derexi-policy-pilot/backend/pulse/sources.py",
+      "source_unchanged": true
+    },
+    {
+      "source": "derexi-policy-pilot/backend/pulse/routes.py",
+      "source_unchanged": true
+    },
+    {
+      "source": "semester_4/DeRexi_Week 8/governance-workspace/evidence/screenshots/09-imported-revision-preview.png",
+      "source_unchanged": true,
+      "copy_matches": true
+    }
+  ]
+}

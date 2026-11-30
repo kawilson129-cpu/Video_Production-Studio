@@ -1,0 +1,423 @@
+{
+  "sha": "c1aa65e921c970d858705fcb4a53a8294d1a4131",
+  "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/trees/c1aa65e921c970d858705fcb4a53a8294d1a4131",
+  "tree": [
+    {
+      "path": ".claude-plugin",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b0770cfa63c434d571608fdca0b8e71edde4a584",
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/trees/b0770cfa63c434d571608fdca0b8e71edde4a584"
+    },
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c5cf62666db3db1497b4bb17e7d7253a864d69b",
+      "size": 990,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/3c5cf62666db3db1497b4bb17e7d7253a864d69b"
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c1a687bf1973397166b54fbea25fa5ac6a6482f",
+      "size": 780,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/3c1a687bf1973397166b54fbea25fa5ac6a6482f"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5d6b44d50549c9061b4193ede9c450d11185fb4",
+      "size": 2544,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/b5d6b44d50549c9061b4193ede9c450d11185fb4"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd4c939a7fd6d6e277293fa36a85145309623aa3",
+      "size": 1070,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/fd4c939a7fd6d6e277293fa36a85145309623aa3"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85143d82b377ad1ccc69222c475d3704c992aaca",
+      "size": 19806,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/85143d82b377ad1ccc69222c475d3704c992aaca"
+    },
+    {
+      "path": "SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf932319e2971a9d9a6d8b79861f091cd5ffc66e",
+      "size": 39343,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/bf932319e2971a9d9a6d8b79861f091cd5ffc66e"
+    },
+    {
+      "path": "assets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b49b0f2e3e9794e093b5aa2dd989b7b29a500b0d",
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/trees/b49b0f2e3e9794e093b5aa2dd989b7b29a500b0d"
+    },
+    {
+      "path": "assets/starter-explainer-jurnalisme.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "086cb895ae9ff41fa4ee5cb4f2362ed43db7e762",
+      "size": 17027,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/086cb895ae9ff41fa4ee5cb4f2362ed43db7e762"
+    },
+    {
+      "path": "assets/starter-explainer-kartun.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1238cf0402499c13fa3fbbe39ce21ef3c60c124d",
+      "size": 17035,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/1238cf0402499c13fa3fbbe39ce21ef3c60c124d"
+    },
+    {
+      "path": "assets/starter-explainer-katalog.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f70fd6f5130dc4a8578b7708d8d387cd231a852",
+      "size": 19528,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/6f70fd6f5130dc4a8578b7708d8d387cd231a852"
+    },
+    {
+      "path": "assets/starter-explainer-panggung.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02513b6b9f30ee9c0e794da034bcf9f631f80567",
+      "size": 20733,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/02513b6b9f30ee9c0e794da034bcf9f631f80567"
+    },
+    {
+      "path": "assets/starter-explainer-sketsa.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1cd98b0a7105b79c2cda9ec073c587ba497425b0",
+      "size": 17302,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/1cd98b0a7105b79c2cda9ec073c587ba497425b0"
+    },
+    {
+      "path": "assets/starter-explainer.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96f0b1e95f44729dce5a882c175cc89831b923ae",
+      "size": 18416,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/96f0b1e95f44729dce5a882c175cc89831b923ae"
+    },
+    {
+      "path": "assets/starter-opener.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9db5c69a964c085988f0dff2bc2b9864a1e410d",
+      "size": 30608,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/e9db5c69a964c085988f0dff2bc2b9864a1e410d"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7094f20c48b08d0723b19df51fdca20693d8505f",
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/trees/7094f20c48b08d0723b19df51fdca20693d8505f"
+    },
+    {
+      "path": "docs/gallery",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f99535e87874db8c569944436e4c5cd355df9456",
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/trees/f99535e87874db8c569944436e4c5cd355df9456"
+    },
+    {
+      "path": "docs/gallery/01-grainy-gradient.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d86b9614c209f36909bc45ef60a5d7ebfb2426d0",
+      "size": 68110,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/d86b9614c209f36909bc45ef60a5d7ebfb2426d0"
+    },
+    {
+      "path": "docs/gallery/02-kinetic-colorblock.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e2bb8ec8c478ddac1e4917d2af6e2c31dad1956",
+      "size": 103702,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/8e2bb8ec8c478ddac1e4917d2af6e2c31dad1956"
+    },
+    {
+      "path": "docs/gallery/03-saas-ui-tour.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc72b0ca22b05d8a663eec688ea21a05079e1700",
+      "size": 75925,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/cc72b0ca22b05d8a663eec688ea21a05079e1700"
+    },
+    {
+      "path": "docs/gallery/04-flat-vector.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84c235569a3db9fd199a1c9910cf3f3ef9443503",
+      "size": 66235,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/84c235569a3db9fd199a1c9910cf3f3ef9443503"
+    },
+    {
+      "path": "docs/gallery/05-continuous-action.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa0b8e7995bbda8e82e2f9a47573f4d158d52c0c",
+      "size": 76637,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/fa0b8e7995bbda8e82e2f9a47573f4d158d52c0c"
+    },
+    {
+      "path": "docs/gallery/06-cartoon-stage.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d8741dd01002929a2c6be69381ed1acbe7b93a4",
+      "size": 50357,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/2d8741dd01002929a2c6be69381ed1acbe7b93a4"
+    },
+    {
+      "path": "docs/gallery/07-flat-pop-photo.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62356dff55c5220ad324ac15030c256be215f82f",
+      "size": 122418,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/62356dff55c5220ad324ac15030c256be215f82f"
+    },
+    {
+      "path": "docs/gallery/08-white-catalog.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b3f28d8005141428d6c91a98ed9c28527eea0d5",
+      "size": 147178,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/9b3f28d8005141428d6c91a98ed9c28527eea0d5"
+    },
+    {
+      "path": "docs/gallery/09-visual-journalism.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "994e5b646a30d11abcaae56ddd6469c3e8e012d1",
+      "size": 208575,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/994e5b646a30d11abcaae56ddd6469c3e8e012d1"
+    },
+    {
+      "path": "docs/gallery/10-vintage-sketch.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ce77a6c9471dace5f90ec10557939470204b6f7",
+      "size": 238104,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/0ce77a6c9471dace5f90ec10557939470204b6f7"
+    },
+    {
+      "path": "docs/gallery/11-cartoon-collage.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b7baac9b69557fd9cfb4482206a6ccf9785de43",
+      "size": 189115,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/1b7baac9b69557fd9cfb4482206a6ccf9785de43"
+    },
+    {
+      "path": "docs/gallery/12-more-combinations.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9e572316eb581a7ba1f83c2ea82ee18693061a2",
+      "size": 133048,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/b9e572316eb581a7ba1f83c2ea82ee18693061a2"
+    },
+    {
+      "path": "docs/gallery/hero.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed2e3901a096eb10cd1c9f552c99eeee9f32f37c",
+      "size": 262834,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/ed2e3901a096eb10cd1c9f552c99eeee9f32f37c"
+    },
+    {
+      "path": "icon.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7be9e025d2f73bd02e48e965c5776c8af8f82174",
+      "size": 178102,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/7be9e025d2f73bd02e48e965c5776c8af8f82174"
+    },
+    {
+      "path": "icon.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbbf67586b0bc303ee05b09871d76642d6f1bf99",
+      "size": 2015,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/bbbf67586b0bc303ee05b09871d76642d6f1bf99"
+    },
+    {
+      "path": "references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e2052fbdf82d094f16e2b6d01c6be150adf78249",
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/trees/e2052fbdf82d094f16e2b6d01c6be150adf78249"
+    },
+    {
+      "path": "references/ae-bridge-higgsfield.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5a9f43e39a2177650dc70dfe9b50dc87a04adbb",
+      "size": 11812,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/d5a9f43e39a2177650dc70dfe9b50dc87a04adbb"
+    },
+    {
+      "path": "references/anti-ppt.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7084ba4c1b41dbd92e7d1178c163b143644dfc63",
+      "size": 11453,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/7084ba4c1b41dbd92e7d1178c163b143644dfc63"
+    },
+    {
+      "path": "references/architecture.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45bc3a08323f8d84c5925166955cf875f253093c",
+      "size": 7663,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/45bc3a08323f8d84c5925166955cf875f253093c"
+    },
+    {
+      "path": "references/explainer.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "07ad4c679b055598e746175bbbaae6d163d0e59c",
+      "size": 34066,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/07ad4c679b055598e746175bbbaae6d163d0e59c"
+    },
+    {
+      "path": "references/kartun-panggung.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8054e50e49d5144baf66378f6cfb19d1ef3c37e",
+      "size": 11892,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/f8054e50e49d5144baf66378f6cfb19d1ef3c37e"
+    },
+    {
+      "path": "references/opener-konsep.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6af43951fc1974797dcb229a66054b58850bdc93",
+      "size": 58022,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/6af43951fc1974797dcb229a66054b58850bdc93"
+    },
+    {
+      "path": "references/roadmap.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5845827750f15871e2b12074e1387710b2a8ef70",
+      "size": 4515,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/5845827750f15871e2b12074e1387710b2a8ef70"
+    },
+    {
+      "path": "references/techniques.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ab5d22f96b72855181472190299d2416fcd0716",
+      "size": 44953,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/3ab5d22f96b72855181472190299d2416fcd0716"
+    },
+    {
+      "path": "scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9eddd43a7b06800774fbee47244cf22c8b53d011",
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/trees/9eddd43a7b06800774fbee47244cf22c8b53d011"
+    },
+    {
+      "path": "scripts/ae",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a5a663cb00f1a1383630b90fc5402a4575431b0d",
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/trees/a5a663cb00f1a1383630b90fc5402a4575431b0d"
+    },
+    {
+      "path": "scripts/ae/bridge",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8fc634b9b3896ec317dee886a1618bdbcf6fb0ec",
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/trees/8fc634b9b3896ec317dee886a1618bdbcf6fb0ec"
+    },
+    {
+      "path": "scripts/ae/bridge/aset-svg.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6350f2021936671198c3d136ead810286b69540",
+      "size": 5978,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/c6350f2021936671198c3d136ead810286b69540"
+    },
+    {
+      "path": "scripts/ae/bridge/package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3844560ad6ac73a4f65c010dfa220f71d4d2b119",
+      "size": 272,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/3844560ad6ac73a4f65c010dfa220f71d4d2b119"
+    },
+    {
+      "path": "scripts/ae/bridge/rig-tokoh.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "245d415dbe30b0b20ea1d81794a9bcd538f079cb",
+      "size": 7319,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/245d415dbe30b0b20ea1d81794a9bcd538f079cb"
+    },
+    {
+      "path": "scripts/ae/bridge/svg2png.cjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bf340fabeadc998af9b5f288e26125d97cef6c9",
+      "size": 1074,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/3bf340fabeadc998af9b5f288e26125d97cef6c9"
+    },
+    {
+      "path": "scripts/export-frames.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50134ab798818b617378724f80c8e0ef0ce363e0",
+      "size": 2677,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/50134ab798818b617378724f80c8e0ef0ce363e0"
+    },
+    {
+      "path": "scripts/kepala-ekspresi.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93104344d5273cf1217e6a162c50e4d12e1ccc0a",
+      "size": 4399,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/93104344d5273cf1217e6a162c50e4d12e1ccc0a"
+    },
+    {
+      "path": "scripts/serve.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9edea7f65c46c6290ae01a3d726045dadacf7e6",
+      "size": 854,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/e9edea7f65c46c6290ae01a3d726045dadacf7e6"
+    },
+    {
+      "path": "scripts/snap.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d9793203747a68c0b95a99692f909866bf7b805",
+      "size": 3086,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/2d9793203747a68c0b95a99692f909866bf7b805"
+    },
+    {
+      "path": "scripts/vo-pauses.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03e92869d87202a7faf2c41736c8e56d13dc7abf",
+      "size": 4793,
+      "url": "https://api.github.com/repos/bangtutorial/bang-motion/git/blobs/03e92869d87202a7faf2c41736c8e56d13dc7abf"
+    }
+  ],
+  "truncated": false
+}

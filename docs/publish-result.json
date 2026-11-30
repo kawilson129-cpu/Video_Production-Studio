@@ -1,0 +1,8 @@
+{
+  "repository": "kawilson129-cpu/Video_Production-Studio",
+  "status": "prepared; remote publication not yet verified",
+  "localGitDir": ".cache/studio-git",
+  "normalGitPointer": "root .git blocked by agent sandbox; run node scripts/repository.mjs connect in normal Terminal",
+  "includes": "studio sources, 57 skills, approved assets, final films, previews, QA, Mac/Windows setup and pinned restoration manifests",
+  "excludes": "credentials, node_modules, Python environments, vendor snapshots, model weights, caches"
+}
