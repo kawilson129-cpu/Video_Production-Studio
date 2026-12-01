@@ -34,3 +34,10 @@ sessions/derexi-graduation-2026/previews/*
 !sessions/derexi-graduation-2026/previews/DeRexi-60s-preview.mp4
 !sessions/derexi-graduation-2026/public/audio/*.wav
 !sessions/derexi-graduation-2026/qa/contact-sheet.jpg
+
+# Keep playable DeRexi V2 checkpoints and QA evidence. Regenerate score WAVs from source.
+!sessions/derexi-v2/previews/
+!sessions/derexi-v2-template-studies/previews/
+!sessions/derexi-v2-template-studies/renders/
+sessions/derexi-v2*/qa/*-picture.mp4
+sessions/derexi-v2*/qa/answer-clean.mp4

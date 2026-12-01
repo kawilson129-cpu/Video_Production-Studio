@@ -54,9 +54,14 @@ if(args.includes('--frames')){
  const child=spawn(ffmpeg,params,{env:{...process.env,DYLD_LIBRARY_PATH:[binaries,process.env.DYLD_LIBRARY_PATH].filter(Boolean).join(path.delimiter)},stdio:['pipe','ignore',log]});
  let failed;child.on('error',e=>failed=e);child.stdin.on('error',e=>failed=e);
  const done=once(child,'close');const started=Date.now();
+ let previousFrame, bytes;
  for(let f=0;f<maxFrames;f++){
   if(failed)throw failed;
-  const bytes=await sharp(Buffer.from(draw(from+f/fps))).resize(w,h).jpeg({quality:95,chromaSubsampling:'4:4:4'}).toBuffer();
+  const frame=draw(from+f/fps);
+  if(frame!==previousFrame){
+   bytes=await sharp(Buffer.from(frame)).resize(w,h).jpeg({quality:95,chromaSubsampling:'4:4:4'}).toBuffer();
+   previousFrame=frame;
+  }
   if(!child.stdin.write(bytes))await Promise.race([once(child.stdin,'drain'),done.then(([code])=>{throw Error('FFmpeg closed '+code+'; see encode log')})]);
   if(f%fps===0)console.log(JSON.stringify({seconds:f/fps,total:maxFrames/fps,elapsed:Math.round((Date.now()-started)/1000)}));
  }

@@ -1,0 +1,13 @@
+{
+  "adapter": "native SVG + Sharp + FFmpeg; separate implementation of the approved storyboard",
+  "output": "sessions/derexi-v2-template-studies/qa/dolly-picture.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "frames": 270,
+  "duration": 9,
+  "sourceFromSeconds": 0,
+  "audio": false,
+  "deterministic": true,
+  "elapsedSeconds": 42.291
+}

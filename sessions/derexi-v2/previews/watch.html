@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>DeRexi V2 · Select a direction</title>
+<style>body{background:#1a120d;color:#f3eee4;font:18px system-ui;max-width:960px;margin:4rem auto;padding:0 1rem}h1,h2{font-family:Georgia;font-weight:400}video{width:100%;display:block}section{margin:3rem 0}</style>
+<h1>DeRexi V2</h1><p>Three nine-second studies. Play each with sound and select a direction.</p>
+<section><h2>A · The Archive</h2><video controls preload="metadata" src="archive.mp4"></video></section>
+<section><h2>B · The Lens</h2><video controls preload="metadata" src="lens.mp4"></video></section>
+<section><h2>C · The Answer</h2><video controls preload="metadata" src="answer.mp4"></video></section>
+<script>document.querySelectorAll('video').forEach(video=>video.addEventListener('play',()=>document.querySelectorAll('video').forEach(other=>{if(other!==video)other.pause()})))</script>
+</html>

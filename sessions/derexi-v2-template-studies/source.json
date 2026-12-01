@@ -1,0 +1,34 @@
+{
+  "type": "local-directory",
+  "location": "/Users/adult/Desktop/Kiona-629/derexi-policy-pilot",
+  "repository": "https://github.com/kawilson129-cpu/Kiona-629",
+  "subdirectory": "derexi-policy-pilot",
+  "commit": "5659dc9fe05de31b18fca390e03130410922adf4",
+  "read_only": true,
+  "capture_mode": "Unchanged production copies from DeRexi V1, with original provenance below.",
+  "assets": [
+    {
+      "source": "semester_5/DeRexi_Week 10/evidence/screenshots/02-assistant-feedback-fixture.png",
+      "copy": "public/screens/assistant.png",
+      "sha256": "8cdfc7ef4bf693d5f77864adc3d31dd11cb77a2f5b3cda5065bc3727e5734b14",
+      "kind": "authentic screenshot; test fixture except historical public Pulse",
+      "sensitivity": "inspected; fictional personas or public UI only",
+      "permission": "user-authorized production copy; underlying product rights retained by owner"
+    },
+    {
+      "source": "semester_4/DeRexi_Week 8/evidence/screenshots/10-policy-health-dashboard.png",
+      "copy": "public/screens/dashboard.png",
+      "sha256": "f33cad3db65072e72add9189d5373397b55b6373c224756b3366e3f3a8a30592",
+      "kind": "authentic screenshot; test fixture except historical public Pulse",
+      "sensitivity": "inspected; fictional personas or public UI only",
+      "permission": "user-authorized production copy; underlying product rights retained by owner"
+    },
+    {
+      "source": "semester_4/DeRexi_Week 8/governance-workspace/evidence/screenshots/09-imported-revision-preview.png",
+      "copy": "public/screens/library.png",
+      "sha256": "50202ec59c50ab104e5e8b7763170b634298b6de2ea2f8576d5ebfea6d07a4f6",
+      "kind": "authentic Policy Library preview inside document workspace; isolated fixture",
+      "sensitivity": "visually inspected; synthetic policy text and fictional persona"
+    }
+  ]
+}

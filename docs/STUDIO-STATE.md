@@ -4,7 +4,7 @@ User's current priority: back up this independent studio to `kawilson129-cpu/Vid
 
 ## Continue here
 
-The user rejected the original DeRexi cut on creative quality. Preserve it as V1 and start a separate V2 session using the [design-first handoff](DESIGN-FIRST.md). The next deliverable is three playable 8–10 second concepts for creative selection. New installs, V2 previews and full production are pending.
+The original DeRexi cut is preserved as V1. The user selected concept C from the [template studies](../sessions/derexi-v2-template-studies/templates.md). The current 30-second [Spark checkpoint](../sessions/derexi-v2-template-studies/previews/launch.html) improves screenshot framing and uses a brighter, original 128 BPM score. It passed technical QA, but the user says it still falls short creatively. Treat it as a checkpoint, with creative approval for final delivery still open. LangEase and Numtera remain references for stronger audience engagement. The [earlier original studies](../sessions/derexi-v2/previews/watch.html) remain available. See the [resource audit](RESOURCE-AUDIT.md) for optional dependencies.
 
 ## Completed
 

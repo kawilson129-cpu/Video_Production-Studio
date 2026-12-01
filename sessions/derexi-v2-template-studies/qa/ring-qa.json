@@ -1,0 +1,46 @@
+{
+  "file": "sessions/derexi-v2-template-studies/previews/ring.mp4",
+  "sha256": "deb01191c0d3f69ca249d33e2d3f32cb8d27c4c5d6f13520676dc7efa6e54d11",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "duration": 9,
+  "videoCodec": "h264",
+  "pixelFormat": "yuvj420p",
+  "audio": {
+    "codec": "aac",
+    "sampleRate": 48000,
+    "channels": 2,
+    "duration": 9
+  },
+  "decodedFrames": 270,
+  "expectedFrames": 270,
+  "decodePassed": true,
+  "frameAnalysis": {
+    "analysisSize": "64×36 RGB, every decoded frame",
+    "blackFrameThreshold": "mean channel value < 3/255",
+    "blackFrames": [],
+    "meanRange": [
+      24.099247685185187,
+      115.94444444444444
+    ],
+    "maximumFrameDifference": 0.010725308641975309,
+    "largeChanges": [],
+    "note": "Large changes are review markers, not automatic defects. Fine typography/clipping requires full-resolution visual review."
+  },
+  "loudness": {
+    "input_i": "-26.73",
+    "input_tp": "-12.55",
+    "input_lra": "2.20",
+    "input_thresh": "-36.73",
+    "output_i": "-16.56",
+    "output_tp": "-2.77",
+    "output_lra": "1.40",
+    "output_thresh": "-26.56",
+    "normalization_type": "dynamic",
+    "target_offset": "0.56"
+  },
+  "listened": false,
+  "notes": "Audio stream decoding and loudness measurements are verified. Earshot works on short audio but has not completed full-film listening; human playback/listening remains recommended.",
+  "passed": true
+}

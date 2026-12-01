@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DeRexi V2 template studies</title>
+<style>body{max-width:960px;margin:3rem auto;background:#17100c;color:#f3eee4;padding:0 1rem;font:17px system-ui}h1,h2{font:normal 2rem Georgia}video{display:block;width:100%}section{margin:3rem 0}</style>
+<h1>DeRexi V2</h1><p>Three nine-second directions. Play with sound.</p>
+<section><h2>A · Policy in Focus</h2><video controls preload="metadata" src="dolly.mp4"></video></section>
+<section><h2>B · The Gold Signal</h2><video controls preload="metadata" src="ring.mp4"></video></section>
+<section><h2>C · The Policy Question</h2><video controls preload="metadata" src="workflow.mp4"></video></section>
+<script>const videos=[...document.querySelectorAll('video')];for(const v of videos)v.addEventListener('play',()=>videos.filter(w=>w!==v).forEach(w=>w.pause()));</script>
+</html>
